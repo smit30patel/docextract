@@ -246,7 +246,8 @@ def ensure_demo_document(db: Session, sample: dict[str, Any]) -> Document:
 
 
 def cached_demo_job(db: Session, doc: Document) -> ExtractionJob | None:
-    """The newest successful extraction of this demo document from the last week."""
+    """The newest successful extraction of this demo document from the last week, made with
+    the current prompt (so a prompt change refreshes the demos instead of serving old output)."""
     since = datetime.now(UTC) - timedelta(days=DEMO_CACHE_DAYS)
     return db.scalar(
         select(ExtractionJob)
@@ -256,6 +257,7 @@ def cached_demo_job(db: Session, doc: Document) -> ExtractionJob | None:
             ExtractionJob.result_json.is_not(None),
             ExtractionJob.status.in_([JobStatus.NEEDS_REVIEW, JobStatus.APPROVED]),
             ExtractionJob.created_at >= since,
+            ExtractionJob.prompt_version == PROMPT_VERSION,
         )
         .order_by(ExtractionJob.id.desc())
         .limit(1)

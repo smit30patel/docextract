@@ -316,6 +316,14 @@ def test_demo_cache_can_be_turned_off(api, monkeypatch):
     assert api.post("/api/demo/samples/invoice_001/run").json()["cached"] is False
 
 
+def test_demo_cache_skips_results_from_an_older_prompt(api):
+    first = api.post("/api/demo/samples/invoice_001/run").json()
+    with api.session() as s:
+        s.get(ExtractionJob, first["job_id"]).prompt_version = "v0"
+        s.commit()
+    assert api.post("/api/demo/samples/invoice_001/run").json()["cached"] is False
+
+
 def test_unknown_demo_sample_404(api):
     assert api.post("/api/demo/samples/nope/run").status_code == 404
 
