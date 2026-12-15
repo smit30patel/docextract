@@ -1,0 +1,20 @@
+{
+  "merchant_name": "Hutchinson Coffee Co.",
+  "date": "2026-07-07",
+  "time": "08:54",
+  "items": [
+    {
+      "name": "Cappuccino",
+      "price": 2.68
+    },
+    {
+      "name": "Avocado Toast",
+      "price": 22.84
+    }
+  ],
+  "subtotal": 25.52,
+  "tax": 2.23,
+  "tip": null,
+  "total": 27.75,
+  "payment_method": "Amex ****4129"
+}

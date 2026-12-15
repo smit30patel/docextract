@@ -1,0 +1,36 @@
+{
+  "merchant_name": "Montgomery Market",
+  "date": "2026-07-22",
+  "time": "09:41",
+  "items": [
+    {
+      "name": "Orange Juice",
+      "price": 4.08
+    },
+    {
+      "name": "Pasta 1lb",
+      "price": 3.21
+    },
+    {
+      "name": "Greek Yogurt",
+      "price": 10.61
+    },
+    {
+      "name": "Chicken Breast",
+      "price": 9.01
+    },
+    {
+      "name": "Apples 3lb",
+      "price": 18.2
+    },
+    {
+      "name": "Sourdough Bread",
+      "price": 4.84
+    }
+  ],
+  "subtotal": 49.95,
+  "tax": 4.12,
+  "tip": null,
+  "total": 54.07,
+  "payment_method": "Amex ****7793"
+}

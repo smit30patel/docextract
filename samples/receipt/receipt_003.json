@@ -1,0 +1,28 @@
+{
+  "merchant_name": "Ramirez Electronics",
+  "date": "2026-07-15",
+  "time": "14:11",
+  "items": [
+    {
+      "name": "Phone Case",
+      "price": 15.61
+    },
+    {
+      "name": "AA Batteries 8pk",
+      "price": 34.69
+    },
+    {
+      "name": "USB-C Cable",
+      "price": 30.77
+    },
+    {
+      "name": "Gel Pens 4pk",
+      "price": 41.15
+    }
+  ],
+  "subtotal": 122.22,
+  "tax": 8.86,
+  "tip": null,
+  "total": 131.08,
+  "payment_method": "Amex ****6589"
+}

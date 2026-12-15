@@ -1,0 +1,31 @@
+# Render Blueprint: the DocExtract API as a free Docker web service.
+# Render dashboard -> New -> Blueprint -> pick this repo. It asks for the `sync: false` values.
+# Free instances sleep after 15 minutes idle (first request then takes about a minute) and
+# have an ephemeral disk (uploaded files disappear on restart; job data stays in Neon).
+services:
+  - type: web
+    name: docextract-api
+    runtime: docker
+    plan: free
+    region: oregon
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    autoDeployTrigger: commit
+    envVars:
+      - key: DATABASE_URL # Neon connection string (postgresql://...?sslmode=require)
+        sync: false
+      - key: ANTHROPIC_API_KEY # paste in the dashboard, never commit
+        sync: false
+      - key: CORS_ORIGINS # the Vercel URL, e.g. https://docextract.vercel.app
+        sync: false
+      - key: LLM_PROVIDER
+        value: anthropic
+      - key: DAILY_LLM_BUDGET_USD
+        value: "2.00"
+      - key: LLM_RATE_LIMIT
+        value: 10/minute
+      - key: TRUSTED_PROXY_HOPS # Render's proxy appends the visitor IP to X-Forwarded-For
+        value: "1"
+      - key: STORAGE_DIR
+        value: /tmp/docextract-storage

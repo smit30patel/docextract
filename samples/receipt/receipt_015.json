@@ -1,0 +1,20 @@
+{
+  "merchant_name": "Rodriguez Electronics",
+  "date": "2026-02-24",
+  "time": "08:27",
+  "items": [
+    {
+      "name": "Sticky Notes",
+      "price": 8.77
+    },
+    {
+      "name": "Phone Case",
+      "price": 30.09
+    }
+  ],
+  "subtotal": 38.86,
+  "tax": 3.4,
+  "tip": null,
+  "total": 42.26,
+  "payment_method": "Cash"
+}

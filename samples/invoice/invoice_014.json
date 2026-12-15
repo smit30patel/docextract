@@ -1,0 +1,55 @@
+{
+  "vendor_name": "Burnett, Smith and Carter",
+  "vendor_address": "48016 Rodriguez Avenue, Ruizhaven, MH 71421",
+  "invoice_number": "#64946",
+  "invoice_date": "2026-11-01",
+  "due_date": "2026-12-16",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Monitor 27 inch",
+      "quantity": 1.0,
+      "unit_price": 448.34,
+      "amount": 448.34
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": 12.0,
+      "unit_price": 666.65,
+      "amount": 7999.8
+    },
+    {
+      "description": "Logo design",
+      "quantity": 3.0,
+      "unit_price": 498.45,
+      "amount": 1495.35
+    },
+    {
+      "description": "Logo design",
+      "quantity": 7.5,
+      "unit_price": 390.67,
+      "amount": 2930.03
+    },
+    {
+      "description": "Cleaning services",
+      "quantity": 12.0,
+      "unit_price": 8.91,
+      "amount": 106.92
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": 5.0,
+      "unit_price": 449.69,
+      "amount": 2248.45
+    },
+    {
+      "description": "Cleaning services",
+      "quantity": 12.0,
+      "unit_price": 539.09,
+      "amount": 6469.08
+    }
+  ],
+  "subtotal": 21697.97,
+  "tax": 4339.59,
+  "total": 26037.56
+}

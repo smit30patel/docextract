@@ -1,0 +1,43 @@
+{
+  "vendor_name": "Rodriguez-Walters",
+  "vendor_address": "3107 Joshua Groves Suite 927, Brendachester, AR 60631",
+  "invoice_number": "A8032",
+  "invoice_date": "2026-09-28",
+  "due_date": "2026-11-12",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Bookkeeping services",
+      "quantity": 1.0,
+      "unit_price": 581.52,
+      "amount": 581.52
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 3.0,
+      "unit_price": 426.72,
+      "amount": 1280.16
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": 1.0,
+      "unit_price": 7.87,
+      "amount": 7.87
+    },
+    {
+      "description": "Data backup service",
+      "quantity": 3.0,
+      "unit_price": 519.04,
+      "amount": 1557.12
+    },
+    {
+      "description": "Staff training workshop",
+      "quantity": 2.5,
+      "unit_price": 150.95,
+      "amount": 377.38
+    }
+  ],
+  "subtotal": 3804.05,
+  "tax": 275.79,
+  "total": 4079.84
+}

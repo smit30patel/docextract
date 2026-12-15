@@ -1,0 +1,36 @@
+{
+  "merchant_name": "Eaton Market",
+  "date": "2026-07-16",
+  "time": "06:19",
+  "items": [
+    {
+      "name": "Pasta 1lb",
+      "price": 21.1
+    },
+    {
+      "name": "Apples 3lb",
+      "price": 6.62
+    },
+    {
+      "name": "Sourdough Bread",
+      "price": 6.43
+    },
+    {
+      "name": "Whole Milk 1gal",
+      "price": 10.05
+    },
+    {
+      "name": "Coffee Beans",
+      "price": 10.13
+    },
+    {
+      "name": "Tomato Sauce",
+      "price": 9.63
+    }
+  ],
+  "subtotal": 63.96,
+  "tax": 5.28,
+  "tip": null,
+  "total": 69.24,
+  "payment_method": "Cash"
+}

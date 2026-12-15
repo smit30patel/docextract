@@ -1,0 +1,20 @@
+{
+  "merchant_name": "Johnson Coffee Co.",
+  "date": "2026-02-27",
+  "time": "01:50",
+  "items": [
+    {
+      "name": "Cold Brew",
+      "price": 5.8
+    },
+    {
+      "name": "Avocado Toast",
+      "price": 14.74
+    }
+  ],
+  "subtotal": 20.54,
+  "tax": 1.49,
+  "tip": null,
+  "total": 22.03,
+  "payment_method": "Mastercard ****6772"
+}

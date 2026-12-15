@@ -1,0 +1,32 @@
+{
+  "merchant_name": "Tucker Bistro",
+  "date": "2026-06-19",
+  "time": "18:47",
+  "items": [
+    {
+      "name": "Margherita Pizza",
+      "price": 12.88
+    },
+    {
+      "name": "Iced Tea",
+      "price": 20.65
+    },
+    {
+      "name": "Caesar Salad",
+      "price": 18.91
+    },
+    {
+      "name": "Pasta Carbonara",
+      "price": 18.93
+    },
+    {
+      "name": "Burger & Fries",
+      "price": 8.79
+    }
+  ],
+  "subtotal": 80.16,
+  "tax": 5.81,
+  "tip": 14.43,
+  "total": 100.4,
+  "payment_method": "Debit ****3513"
+}

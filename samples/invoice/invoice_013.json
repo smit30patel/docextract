@@ -1,0 +1,25 @@
+{
+  "vendor_name": "Smith Ltd",
+  "vendor_address": "7019 Wayne Court Suite 820, Fosterland, MP 25300",
+  "invoice_number": "INV-66807",
+  "invoice_date": "2026-06-18",
+  "due_date": "2026-07-03",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Payroll processing",
+      "quantity": 1.0,
+      "unit_price": 271.84,
+      "amount": 271.84
+    },
+    {
+      "description": "Consulting hours",
+      "quantity": 4.0,
+      "unit_price": 449.58,
+      "amount": 1798.32
+    }
+  ],
+  "subtotal": 2070.16,
+  "tax": 0.0,
+  "total": 2070.16
+}

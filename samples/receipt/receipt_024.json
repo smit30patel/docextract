@@ -1,0 +1,32 @@
+{
+  "merchant_name": "Ramos Coffee Co.",
+  "date": "2026-08-11",
+  "time": "12:31",
+  "items": [
+    {
+      "name": "Avocado Toast",
+      "price": 20.17
+    },
+    {
+      "name": "Cappuccino",
+      "price": 8.81
+    },
+    {
+      "name": "Blueberry Muffin",
+      "price": 22.76
+    },
+    {
+      "name": "Bagel",
+      "price": 20.48
+    },
+    {
+      "name": "Cold Brew",
+      "price": 20.61
+    }
+  ],
+  "subtotal": 92.83,
+  "tax": 8.12,
+  "tip": null,
+  "total": 100.95,
+  "payment_method": "Debit ****7452"
+}

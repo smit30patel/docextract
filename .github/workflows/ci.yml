@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Tesseract (OCR tests)
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends tesseract-ocr
+      - uses: astral-sh/setup-uv@v6
+      - name: Install
+        run: uv sync --frozen --python 3.12
+      - name: Lint
+        run: |
+          uv run ruff check . ../samples ../scripts ../evals
+          uv run ruff format --check . ../samples ../scripts ../evals
+      - name: Type check
+        run: uv run mypy app ../samples/generate.py ../scripts ../evals
+      - name: Tests
+        run: uv run pytest -q
+
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    env:
+      NEXT_PUBLIC_API_URL: http://localhost:8000
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - uses: astral-sh/setup-uv@v6
+      - name: Install
+        run: |
+          npm ci
+          (cd ../backend && uv sync --frozen --python 3.12)
+          npx playwright install --with-deps chromium
+      - name: Lint and type check
+        run: |
+          npm run lint
+          npm run typecheck
+      - name: Build
+        run: npm run build
+      - name: Smoke test (real backend, offline fake LLM)
+        run: npx playwright test --trace off

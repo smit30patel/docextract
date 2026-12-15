@@ -1,0 +1,32 @@
+{
+  "merchant_name": "Foster Market",
+  "date": "2026-06-08",
+  "time": "23:09",
+  "items": [
+    {
+      "name": "Orange Juice",
+      "price": 22.48
+    },
+    {
+      "name": "Chicken Breast",
+      "price": 6.0
+    },
+    {
+      "name": "Whole Milk 1gal",
+      "price": 17.04
+    },
+    {
+      "name": "Eggs Dozen",
+      "price": 4.49
+    },
+    {
+      "name": "Apples 3lb",
+      "price": 7.15
+    }
+  ],
+  "subtotal": 57.16,
+  "tax": 4.14,
+  "tip": null,
+  "total": 61.3,
+  "payment_method": "Amex ****8250"
+}

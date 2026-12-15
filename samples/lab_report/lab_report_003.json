@@ -1,0 +1,56 @@
+{
+  "patient_id": "PT-310007",
+  "collection_date": "2026-10-31",
+  "lab_name": "Knapp Diagnostics",
+  "results": [
+    {
+      "test_name": "Triglycerides",
+      "value": 156.0,
+      "unit": "mg/dL",
+      "reference_range": "<150",
+      "flag": "high"
+    },
+    {
+      "test_name": "HDL Cholesterol",
+      "value": 66.0,
+      "unit": "mg/dL",
+      "reference_range": ">40",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Sodium",
+      "value": 139.0,
+      "unit": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Glucose",
+      "value": 80.0,
+      "unit": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Potassium",
+      "value": 4.0,
+      "unit": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "normal"
+    },
+    {
+      "test_name": "TSH",
+      "value": 3.01,
+      "unit": "mIU/L",
+      "reference_range": "0.4-4.0",
+      "flag": "normal"
+    },
+    {
+      "test_name": "WBC",
+      "value": 8.2,
+      "unit": "10^3/uL",
+      "reference_range": "4.5-11.0",
+      "flag": "normal"
+    }
+  ]
+}

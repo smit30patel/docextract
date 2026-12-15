@@ -1,0 +1,40 @@
+{
+  "merchant_name": "Waters Bistro",
+  "date": "2026-04-15",
+  "time": "18:47",
+  "items": [
+    {
+      "name": "Craft Beer",
+      "price": 5.92
+    },
+    {
+      "name": "Pasta Carbonara",
+      "price": 22.35
+    },
+    {
+      "name": "Tiramisu",
+      "price": 8.8
+    },
+    {
+      "name": "Iced Tea",
+      "price": 15.57
+    },
+    {
+      "name": "Margherita Pizza",
+      "price": 16.83
+    },
+    {
+      "name": "Soda",
+      "price": 15.44
+    },
+    {
+      "name": "Garlic Bread",
+      "price": 21.95
+    }
+  ],
+  "subtotal": 106.86,
+  "tax": 9.35,
+  "tip": 21.37,
+  "total": 137.58,
+  "payment_method": "Visa ****8364"
+}

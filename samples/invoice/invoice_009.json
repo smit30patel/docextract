@@ -1,0 +1,55 @@
+{
+  "vendor_name": "Hernandez, Mcdonald and Garcia",
+  "vendor_address": "549 Underwood Run Apt. 650, East Mary, AL 50428",
+  "invoice_number": "#47335",
+  "invoice_date": "2026-11-17",
+  "due_date": "2026-12-01",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Logo design",
+      "quantity": 1.0,
+      "unit_price": 148.17,
+      "amount": 148.17
+    },
+    {
+      "description": "Data backup service",
+      "quantity": 1.0,
+      "unit_price": 321.75,
+      "amount": 321.75
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": 3.0,
+      "unit_price": 593.89,
+      "amount": 1781.67
+    },
+    {
+      "description": "Data backup service",
+      "quantity": 7.5,
+      "unit_price": 120.42,
+      "amount": 903.15
+    },
+    {
+      "description": "Software license - annual",
+      "quantity": 1.0,
+      "unit_price": 130.09,
+      "amount": 130.09
+    },
+    {
+      "description": "On-site support visit",
+      "quantity": 1.0,
+      "unit_price": 922.97,
+      "amount": 922.97
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 7.5,
+      "unit_price": 309.38,
+      "amount": 2320.35
+    }
+  ],
+  "subtotal": 6528.15,
+  "tax": 1305.63,
+  "total": 7833.78
+}

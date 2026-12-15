@@ -1,0 +1,25 @@
+{
+  "vendor_name": "Graves and Sons",
+  "vendor_address": "868 Matthew Points, Port Timothytown, NY 28599",
+  "invoice_number": "#12407",
+  "invoice_date": "2026-07-16",
+  "due_date": "2026-09-14",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Cleaning services",
+      "quantity": 1.0,
+      "unit_price": 142.12,
+      "amount": 142.12
+    },
+    {
+      "description": "Cleaning services",
+      "quantity": 5.0,
+      "unit_price": 895.14,
+      "amount": 4475.7
+    }
+  ],
+  "subtotal": 4617.82,
+  "tax": 0.0,
+  "total": 4617.82
+}

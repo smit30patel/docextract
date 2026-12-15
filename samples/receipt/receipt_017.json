@@ -1,0 +1,32 @@
+{
+  "merchant_name": "Reynolds Market",
+  "date": "2026-09-25",
+  "time": "19:27",
+  "items": [
+    {
+      "name": "Whole Milk 1gal",
+      "price": 7.76
+    },
+    {
+      "name": "Apples 3lb",
+      "price": 21.25
+    },
+    {
+      "name": "Eggs Dozen",
+      "price": 12.87
+    },
+    {
+      "name": "Pasta 1lb",
+      "price": 20.27
+    },
+    {
+      "name": "Chicken Breast",
+      "price": 13.59
+    }
+  ],
+  "subtotal": 75.74,
+  "tax": 6.63,
+  "tip": null,
+  "total": 82.37,
+  "payment_method": "Amex ****7365"
+}

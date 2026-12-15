@@ -1,0 +1,24 @@
+{
+  "merchant_name": "Walker Electronics",
+  "date": "2026-09-10",
+  "time": "09:44",
+  "items": [
+    {
+      "name": "Sticky Notes",
+      "price": 45.04
+    },
+    {
+      "name": "Notebook",
+      "price": 5.56
+    },
+    {
+      "name": "AA Batteries 8pk",
+      "price": 30.65
+    }
+  ],
+  "subtotal": 81.25,
+  "tax": 6.7,
+  "tip": null,
+  "total": 87.95,
+  "payment_method": "Debit ****2459"
+}

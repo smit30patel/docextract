@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Marks-Thomas",
+  "vendor_address": "14303 Stephanie Mill, Luisville, PA 95102",
+  "invoice_number": "INV-80211",
+  "invoice_date": "2026-02-15",
+  "due_date": "2026-04-01",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Printer toner cartridge",
+      "quantity": 12.0,
+      "unit_price": 139.25,
+      "amount": 1671.0
+    },
+    {
+      "description": "Software license - annual",
+      "quantity": 1.0,
+      "unit_price": 891.96,
+      "amount": 891.96
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": 2.0,
+      "unit_price": 60.91,
+      "amount": 121.82
+    },
+    {
+      "description": "Copy paper (case of 10)",
+      "quantity": 5.0,
+      "unit_price": 419.39,
+      "amount": 2096.95
+    }
+  ],
+  "subtotal": 4781.73,
+  "tax": 0.0,
+  "total": 4781.73
+}

@@ -1,0 +1,61 @@
+{
+  "vendor_name": "Fuller-Moore",
+  "vendor_address": "60743 Rogers Squares Suite 721, Holtberg, NC 75233",
+  "invoice_number": "#1368",
+  "invoice_date": "2026-01-08",
+  "due_date": "2026-02-07",
+  "currency": "CAD",
+  "line_items": [
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 10.0,
+      "unit_price": 598.19,
+      "amount": 5981.9
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": 4.0,
+      "unit_price": 180.92,
+      "amount": 723.68
+    },
+    {
+      "description": "Shipping & handling",
+      "quantity": 7.5,
+      "unit_price": 31.38,
+      "amount": 235.35
+    },
+    {
+      "description": "Data backup service",
+      "quantity": 2.0,
+      "unit_price": 324.28,
+      "amount": 648.56
+    },
+    {
+      "description": "Payroll processing",
+      "quantity": 10.0,
+      "unit_price": 169.54,
+      "amount": 1695.4
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 1.0,
+      "unit_price": 497.51,
+      "amount": 497.51
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": 2.5,
+      "unit_price": 781.86,
+      "amount": 1954.65
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": 10.0,
+      "unit_price": 345.63,
+      "amount": 3456.3
+    }
+  ],
+  "subtotal": 15193.35,
+  "tax": 759.67,
+  "total": 15953.02
+}

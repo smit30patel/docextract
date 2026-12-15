@@ -1,0 +1,32 @@
+{
+  "merchant_name": "Ellis Coffee Co.",
+  "date": "2026-11-06",
+  "time": "01:55",
+  "items": [
+    {
+      "name": "Bagel",
+      "price": 2.14
+    },
+    {
+      "name": "Chai Tea",
+      "price": 10.13
+    },
+    {
+      "name": "Latte",
+      "price": 13.79
+    },
+    {
+      "name": "Blueberry Muffin",
+      "price": 20.98
+    },
+    {
+      "name": "Cappuccino",
+      "price": 10.04
+    }
+  ],
+  "subtotal": 57.08,
+  "tax": 3.42,
+  "tip": null,
+  "total": 60.5,
+  "payment_method": "Mastercard ****7271"
+}

@@ -1,0 +1,25 @@
+{
+  "vendor_name": "Knight Inc",
+  "vendor_address": "234 Medina Expressway, North Christina, IA 10821",
+  "invoice_number": "29390",
+  "invoice_date": "2026-04-17",
+  "due_date": "2026-05-17",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Website maintenance",
+      "quantity": 2.5,
+      "unit_price": 846.67,
+      "amount": 2116.68
+    },
+    {
+      "description": "Website maintenance",
+      "quantity": 2.5,
+      "unit_price": 572.54,
+      "amount": 1431.35
+    }
+  ],
+  "subtotal": 3548.03,
+  "tax": 354.8,
+  "total": 3902.83
+}

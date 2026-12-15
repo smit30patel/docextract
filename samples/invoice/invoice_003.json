@@ -1,0 +1,31 @@
+{
+  "vendor_name": "Robinson LLC",
+  "vendor_address": "475 Linda Roads Suite 115, North Margaret, SD 28905",
+  "invoice_number": "INV-48108",
+  "invoice_date": "2026-09-25",
+  "due_date": "2026-10-10",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Data backup service",
+      "quantity": 2.0,
+      "unit_price": 722.13,
+      "amount": 1444.26
+    },
+    {
+      "description": "Data backup service",
+      "quantity": 2.5,
+      "unit_price": 291.87,
+      "amount": 729.68
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": 1.0,
+      "unit_price": 764.36,
+      "amount": 764.36
+    }
+  ],
+  "subtotal": 2938.3,
+  "tax": 0.0,
+  "total": 2938.3
+}

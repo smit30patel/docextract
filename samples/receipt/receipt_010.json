@@ -1,0 +1,20 @@
+{
+  "merchant_name": "Donovan Bistro",
+  "date": "2026-08-19",
+  "time": "02:17",
+  "items": [
+    {
+      "name": "Burger & Fries",
+      "price": 15.33
+    },
+    {
+      "name": "Caesar Salad",
+      "price": 23.3
+    }
+  ],
+  "subtotal": 38.63,
+  "tax": 3.38,
+  "tip": 5.79,
+  "total": 47.8,
+  "payment_method": "Debit ****1057"
+}

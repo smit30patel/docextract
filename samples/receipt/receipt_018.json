@@ -1,0 +1,36 @@
+{
+  "merchant_name": "Andrews Bistro",
+  "date": "2026-07-22",
+  "time": "11:36",
+  "items": [
+    {
+      "name": "Soda",
+      "price": 12.92
+    },
+    {
+      "name": "Caesar Salad",
+      "price": 6.06
+    },
+    {
+      "name": "Craft Beer",
+      "price": 9.22
+    },
+    {
+      "name": "Margherita Pizza",
+      "price": 17.0
+    },
+    {
+      "name": "Tiramisu",
+      "price": 21.23
+    },
+    {
+      "name": "Iced Tea",
+      "price": 5.63
+    }
+  ],
+  "subtotal": 72.06,
+  "tax": 5.94,
+  "tip": 12.97,
+  "total": 90.97,
+  "payment_method": "Debit ****9768"
+}

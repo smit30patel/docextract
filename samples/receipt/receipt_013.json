@@ -1,0 +1,20 @@
+{
+  "merchant_name": "Smith Market",
+  "date": "2026-10-06",
+  "time": "01:11",
+  "items": [
+    {
+      "name": "Apples 3lb",
+      "price": 20.99
+    },
+    {
+      "name": "Tomato Sauce",
+      "price": 5.41
+    }
+  ],
+  "subtotal": 26.4,
+  "tax": 1.58,
+  "tip": null,
+  "total": 27.98,
+  "payment_method": "Amex ****1737"
+}

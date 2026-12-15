@@ -1,0 +1,24 @@
+{
+  "merchant_name": "Waters Electronics",
+  "date": "2026-10-08",
+  "time": "23:48",
+  "items": [
+    {
+      "name": "Notebook",
+      "price": 59.89
+    },
+    {
+      "name": "Phone Case",
+      "price": 41.98
+    },
+    {
+      "name": "Gel Pens 4pk",
+      "price": 33.26
+    }
+  ],
+  "subtotal": 135.13,
+  "tax": 9.8,
+  "tip": null,
+  "total": 144.93,
+  "payment_method": "Debit ****9216"
+}

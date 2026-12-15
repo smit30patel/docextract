@@ -1,0 +1,63 @@
+{
+  "patient_id": "MRN-104991",
+  "collection_date": "2026-01-18",
+  "lab_name": "Wells Labs",
+  "results": [
+    {
+      "test_name": "TSH",
+      "value": 2.57,
+      "unit": "mIU/L",
+      "reference_range": "0.4-4.0",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Hemoglobin",
+      "value": 13.9,
+      "unit": "g/dL",
+      "reference_range": "13.5-17.5",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Platelets",
+      "value": 478.0,
+      "unit": "10^3/uL",
+      "reference_range": "150-400",
+      "flag": "high"
+    },
+    {
+      "test_name": "Glucose",
+      "value": 75.0,
+      "unit": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Creatinine",
+      "value": 0.75,
+      "unit": "mg/dL",
+      "reference_range": "0.6-1.3",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Sodium",
+      "value": 144.0,
+      "unit": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Total Cholesterol",
+      "value": 212.0,
+      "unit": "mg/dL",
+      "reference_range": "<200",
+      "flag": "high"
+    },
+    {
+      "test_name": "Triglycerides",
+      "value": 68.0,
+      "unit": "mg/dL",
+      "reference_range": "<150",
+      "flag": "normal"
+    }
+  ]
+}

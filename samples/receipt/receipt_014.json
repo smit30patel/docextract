@@ -1,0 +1,36 @@
+{
+  "merchant_name": "Hicks Bistro",
+  "date": "2026-07-20",
+  "time": "17:52",
+  "items": [
+    {
+      "name": "Pasta Carbonara",
+      "price": 7.01
+    },
+    {
+      "name": "Soda",
+      "price": 17.89
+    },
+    {
+      "name": "Fish Tacos",
+      "price": 16.96
+    },
+    {
+      "name": "Craft Beer",
+      "price": 7.4
+    },
+    {
+      "name": "Garlic Bread",
+      "price": 21.06
+    },
+    {
+      "name": "Tiramisu",
+      "price": 12.82
+    }
+  ],
+  "subtotal": 83.14,
+  "tax": 6.86,
+  "tip": 14.97,
+  "total": 104.97,
+  "payment_method": "Debit ****4348"
+}

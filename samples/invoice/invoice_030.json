@@ -1,0 +1,229 @@
+{
+  "vendor_name": "Dominguez-Potts",
+  "vendor_address": "7343 Merritt Station, North Tonya, NY 89647",
+  "invoice_number": "INV-8748",
+  "invoice_date": "2026-02-10",
+  "due_date": "2026-02-24",
+  "currency": "CAD",
+  "line_items": [
+    {
+      "description": "Website maintenance",
+      "quantity": 1.0,
+      "unit_price": 899.39,
+      "amount": 899.39
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 3.0,
+      "unit_price": 426.72,
+      "amount": 1280.16
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": 3.0,
+      "unit_price": 217.23,
+      "amount": 651.69
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": 1.0,
+      "unit_price": 4.72,
+      "amount": 4.72
+    },
+    {
+      "description": "Logo design",
+      "quantity": 7.5,
+      "unit_price": 46.84,
+      "amount": 351.3
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": 1.0,
+      "unit_price": 442.3,
+      "amount": 442.3
+    },
+    {
+      "description": "On-site support visit",
+      "quantity": 3.0,
+      "unit_price": 250.76,
+      "amount": 752.28
+    },
+    {
+      "description": "Shipping & handling",
+      "quantity": 1.0,
+      "unit_price": 942.29,
+      "amount": 942.29
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": 3.0,
+      "unit_price": 899.2,
+      "amount": 2697.6
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": 12.0,
+      "unit_price": 172.9,
+      "amount": 2074.8
+    },
+    {
+      "description": "Cleaning services",
+      "quantity": 3.0,
+      "unit_price": 839.61,
+      "amount": 2518.83
+    },
+    {
+      "description": "Consulting hours",
+      "quantity": 7.5,
+      "unit_price": 401.19,
+      "amount": 3008.93
+    },
+    {
+      "description": "Website maintenance",
+      "quantity": 1.0,
+      "unit_price": 883.22,
+      "amount": 883.22
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": 7.5,
+      "unit_price": 848.12,
+      "amount": 6360.9
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": 2.5,
+      "unit_price": 213.25,
+      "amount": 533.13
+    },
+    {
+      "description": "Shipping & handling",
+      "quantity": 1.0,
+      "unit_price": 747.95,
+      "amount": 747.95
+    },
+    {
+      "description": "Cleaning services",
+      "quantity": 2.5,
+      "unit_price": 881.53,
+      "amount": 2203.83
+    },
+    {
+      "description": "On-site support visit",
+      "quantity": 4.0,
+      "unit_price": 544.32,
+      "amount": 2177.28
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 3.0,
+      "unit_price": 681.97,
+      "amount": 2045.91
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 1.0,
+      "unit_price": 229.88,
+      "amount": 229.88
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": 12.0,
+      "unit_price": 295.26,
+      "amount": 3543.12
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": 1.0,
+      "unit_price": 274.47,
+      "amount": 274.47
+    },
+    {
+      "description": "Payroll processing",
+      "quantity": 4.0,
+      "unit_price": 39.53,
+      "amount": 158.12
+    },
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 10.0,
+      "unit_price": 334.49,
+      "amount": 3344.9
+    },
+    {
+      "description": "Data backup service",
+      "quantity": 3.0,
+      "unit_price": 789.91,
+      "amount": 2369.73
+    },
+    {
+      "description": "Data backup service",
+      "quantity": 7.5,
+      "unit_price": 911.71,
+      "amount": 6837.83
+    },
+    {
+      "description": "Shipping & handling",
+      "quantity": 2.5,
+      "unit_price": 823.06,
+      "amount": 2057.65
+    },
+    {
+      "description": "Consulting hours",
+      "quantity": 1.0,
+      "unit_price": 727.74,
+      "amount": 727.74
+    },
+    {
+      "description": "Payroll processing",
+      "quantity": 1.0,
+      "unit_price": 762.2,
+      "amount": 762.2
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": 5.0,
+      "unit_price": 918.67,
+      "amount": 4593.35
+    },
+    {
+      "description": "Software license - annual",
+      "quantity": 1.0,
+      "unit_price": 323.07,
+      "amount": 323.07
+    },
+    {
+      "description": "Copy paper (case of 10)",
+      "quantity": 10.0,
+      "unit_price": 105.65,
+      "amount": 1056.5
+    },
+    {
+      "description": "Website maintenance",
+      "quantity": 4.0,
+      "unit_price": 896.73,
+      "amount": 3586.92
+    },
+    {
+      "description": "Shipping & handling",
+      "quantity": 4.0,
+      "unit_price": 5.09,
+      "amount": 20.36
+    },
+    {
+      "description": "Cleaning services",
+      "quantity": 1.0,
+      "unit_price": 544.49,
+      "amount": 544.49
+    },
+    {
+      "description": "On-site support visit",
+      "quantity": 1.0,
+      "unit_price": 279.69,
+      "amount": 279.69
+    }
+  ],
+  "subtotal": 61286.53,
+  "tax": 4902.92,
+  "total": 66189.45
+}

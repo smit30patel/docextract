@@ -1,0 +1,36 @@
+{
+  "merchant_name": "Morrison Electronics",
+  "date": "2026-01-07",
+  "time": "13:22",
+  "items": [
+    {
+      "name": "Phone Case",
+      "price": 5.39
+    },
+    {
+      "name": "Gel Pens 4pk",
+      "price": 4.56
+    },
+    {
+      "name": "AA Batteries 8pk",
+      "price": 41.23
+    },
+    {
+      "name": "USB-C Cable",
+      "price": 19.88
+    },
+    {
+      "name": "Notebook",
+      "price": 15.12
+    },
+    {
+      "name": "HDMI Cable",
+      "price": 44.14
+    }
+  ],
+  "subtotal": 130.32,
+  "tax": 7.82,
+  "tip": null,
+  "total": 138.14,
+  "payment_method": "Visa ****6179"
+}

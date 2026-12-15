@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Davis-Foley",
+  "vendor_address": "29057 Daniel Alley, Dorisberg, AZ 43943",
+  "invoice_number": "#87688",
+  "invoice_date": "2026-05-27",
+  "due_date": "2026-06-26",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Shipping & handling",
+      "quantity": 1.0,
+      "unit_price": 702.01,
+      "amount": 702.01
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": 1.0,
+      "unit_price": 162.16,
+      "amount": 162.16
+    },
+    {
+      "description": "Copy paper (case of 10)",
+      "quantity": 2.5,
+      "unit_price": 810.24,
+      "amount": 2025.6
+    },
+    {
+      "description": "Website maintenance",
+      "quantity": 10.0,
+      "unit_price": 104.28,
+      "amount": 1042.8
+    }
+  ],
+  "subtotal": 3932.57,
+  "tax": 393.26,
+  "total": 4325.83
+}

@@ -1,0 +1,49 @@
+{
+  "vendor_name": "Sims, Robertson and Gomez",
+  "vendor_address": "383 Barbara Green Suite 931, Wardhaven, CO 69061",
+  "invoice_number": "INV-69560",
+  "invoice_date": "2026-10-26",
+  "due_date": "2026-12-25",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 7.5,
+      "unit_price": 35.43,
+      "amount": 265.73
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": 4.0,
+      "unit_price": 389.89,
+      "amount": 1559.56
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 2.5,
+      "unit_price": 191.55,
+      "amount": 478.88
+    },
+    {
+      "description": "Software license - annual",
+      "quantity": 1.0,
+      "unit_price": 549.77,
+      "amount": 549.77
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": 2.5,
+      "unit_price": 460.73,
+      "amount": 1151.83
+    },
+    {
+      "description": "On-site support visit",
+      "quantity": 1.0,
+      "unit_price": 647.42,
+      "amount": 647.42
+    }
+  ],
+  "subtotal": 4653.19,
+  "tax": 337.36,
+  "total": 4990.55
+}

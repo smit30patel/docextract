@@ -1,0 +1,253 @@
+{
+  "vendor_name": "Hansen, Sims and Ellis",
+  "vendor_address": "7186 Hannah Lane, Danielburgh, MA 18611",
+  "invoice_number": "#29270",
+  "invoice_date": "2026-06-04",
+  "due_date": "2026-06-19",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Staff training workshop",
+      "quantity": 12.0,
+      "unit_price": 475.5,
+      "amount": 5706.0
+    },
+    {
+      "description": "Staff training workshop",
+      "quantity": 5.0,
+      "unit_price": 66.86,
+      "amount": 334.3
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 1.0,
+      "unit_price": 480.25,
+      "amount": 480.25
+    },
+    {
+      "description": "Shipping & handling",
+      "quantity": 3.0,
+      "unit_price": 359.96,
+      "amount": 1079.88
+    },
+    {
+      "description": "Copy paper (case of 10)",
+      "quantity": 1.0,
+      "unit_price": 493.07,
+      "amount": 493.07
+    },
+    {
+      "description": "Data backup service",
+      "quantity": 1.0,
+      "unit_price": 395.64,
+      "amount": 395.64
+    },
+    {
+      "description": "Payroll processing",
+      "quantity": 10.0,
+      "unit_price": 591.94,
+      "amount": 5919.4
+    },
+    {
+      "description": "Consulting hours",
+      "quantity": 7.5,
+      "unit_price": 430.69,
+      "amount": 3230.18
+    },
+    {
+      "description": "Copy paper (case of 10)",
+      "quantity": 1.0,
+      "unit_price": 699.74,
+      "amount": 699.74
+    },
+    {
+      "description": "Website maintenance",
+      "quantity": 2.0,
+      "unit_price": 832.59,
+      "amount": 1665.18
+    },
+    {
+      "description": "Copy paper (case of 10)",
+      "quantity": 10.0,
+      "unit_price": 78.48,
+      "amount": 784.8
+    },
+    {
+      "description": "Data backup service",
+      "quantity": 7.5,
+      "unit_price": 799.59,
+      "amount": 5996.93
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": 1.0,
+      "unit_price": 599.12,
+      "amount": 599.12
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 10.0,
+      "unit_price": 626.06,
+      "amount": 6260.6
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 7.5,
+      "unit_price": 240.82,
+      "amount": 1806.15
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": 1.0,
+      "unit_price": 516.11,
+      "amount": 516.11
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 3.0,
+      "unit_price": 528.0,
+      "amount": 1584.0
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": 1.0,
+      "unit_price": 506.9,
+      "amount": 506.9
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 7.5,
+      "unit_price": 499.06,
+      "amount": 3742.95
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": 1.0,
+      "unit_price": 399.73,
+      "amount": 399.73
+    },
+    {
+      "description": "Website maintenance",
+      "quantity": 2.5,
+      "unit_price": 96.32,
+      "amount": 240.8
+    },
+    {
+      "description": "Payroll processing",
+      "quantity": 2.5,
+      "unit_price": 760.49,
+      "amount": 1901.23
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": 12.0,
+      "unit_price": 263.07,
+      "amount": 3156.84
+    },
+    {
+      "description": "Data backup service",
+      "quantity": 1.0,
+      "unit_price": 428.49,
+      "amount": 428.49
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": 1.0,
+      "unit_price": 377.64,
+      "amount": 377.64
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 10.0,
+      "unit_price": 381.04,
+      "amount": 3810.4
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": 1.0,
+      "unit_price": 168.32,
+      "amount": 168.32
+    },
+    {
+      "description": "On-site support visit",
+      "quantity": 10.0,
+      "unit_price": 370.82,
+      "amount": 3708.2
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": 4.0,
+      "unit_price": 787.19,
+      "amount": 3148.76
+    },
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 4.0,
+      "unit_price": 663.39,
+      "amount": 2653.56
+    },
+    {
+      "description": "Shipping & handling",
+      "quantity": 1.0,
+      "unit_price": 349.2,
+      "amount": 349.2
+    },
+    {
+      "description": "Shipping & handling",
+      "quantity": 1.0,
+      "unit_price": 94.16,
+      "amount": 94.16
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": 2.5,
+      "unit_price": 359.77,
+      "amount": 899.43
+    },
+    {
+      "description": "Website maintenance",
+      "quantity": 2.5,
+      "unit_price": 45.89,
+      "amount": 114.73
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 1.0,
+      "unit_price": 169.68,
+      "amount": 169.68
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": 5.0,
+      "unit_price": 497.39,
+      "amount": 2486.95
+    },
+    {
+      "description": "Website maintenance",
+      "quantity": 7.5,
+      "unit_price": 279.08,
+      "amount": 2093.1
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 5.0,
+      "unit_price": 536.35,
+      "amount": 2681.75
+    },
+    {
+      "description": "Cleaning services",
+      "quantity": 1.0,
+      "unit_price": 254.21,
+      "amount": 254.21
+    },
+    {
+      "description": "Logo design",
+      "quantity": 1.0,
+      "unit_price": 150.85,
+      "amount": 150.85
+    }
+  ],
+  "subtotal": 71089.23,
+  "tax": 5687.14,
+  "total": 76776.37
+}

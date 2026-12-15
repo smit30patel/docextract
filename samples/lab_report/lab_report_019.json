@@ -1,0 +1,56 @@
+{
+  "patient_id": "PT-479801",
+  "collection_date": "2026-11-17",
+  "lab_name": "Cook Clinical Laboratory",
+  "results": [
+    {
+      "test_name": "Calcium",
+      "value": 8.5,
+      "unit": "mg/dL",
+      "reference_range": "8.6-10.3",
+      "flag": "low"
+    },
+    {
+      "test_name": "Potassium",
+      "value": 5.2,
+      "unit": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "high"
+    },
+    {
+      "test_name": "HDL Cholesterol",
+      "value": 60.0,
+      "unit": "mg/dL",
+      "reference_range": ">40",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Triglycerides",
+      "value": 72.0,
+      "unit": "mg/dL",
+      "reference_range": "<150",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Total Cholesterol",
+      "value": 176.0,
+      "unit": "mg/dL",
+      "reference_range": "<200",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Hemoglobin",
+      "value": 15.2,
+      "unit": "g/dL",
+      "reference_range": "13.5-17.5",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Platelets",
+      "value": 301.0,
+      "unit": "10^3/uL",
+      "reference_range": "150-400",
+      "flag": "normal"
+    }
+  ]
+}

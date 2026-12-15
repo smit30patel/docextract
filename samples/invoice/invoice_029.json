@@ -1,0 +1,55 @@
+{
+  "vendor_name": "Wilson, Hickman and Huff",
+  "vendor_address": "288 Tammy Row Suite 386, West Elizabeth, NE 22776",
+  "invoice_number": "A96751",
+  "invoice_date": "2026-02-24",
+  "due_date": "2026-03-26",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Network switch 24-port",
+      "quantity": 1.0,
+      "unit_price": 563.03,
+      "amount": 563.03
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": 7.5,
+      "unit_price": 414.62,
+      "amount": 3109.65
+    },
+    {
+      "description": "Payroll processing",
+      "quantity": 12.0,
+      "unit_price": 487.15,
+      "amount": 5845.8
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": 7.5,
+      "unit_price": 245.94,
+      "amount": 1844.55
+    },
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 12.0,
+      "unit_price": 729.42,
+      "amount": 8753.04
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": 3.0,
+      "unit_price": 635.19,
+      "amount": 1905.57
+    },
+    {
+      "description": "Payroll processing",
+      "quantity": 1.0,
+      "unit_price": 399.97,
+      "amount": 399.97
+    }
+  ],
+  "subtotal": 22421.61,
+  "tax": 0.0,
+  "total": 22421.61
+}

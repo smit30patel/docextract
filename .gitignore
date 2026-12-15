@@ -1,0 +1,19 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.db
+storage/
+node_modules/
+.next/
+.DS_Store
+
+storage-*/
+
+ARCHITECTURE.md
+# Private docs (kept locally, never published)
+private-docs/
+frontend/AGENTS.md

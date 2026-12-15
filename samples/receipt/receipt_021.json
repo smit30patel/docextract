@@ -1,0 +1,36 @@
+{
+  "merchant_name": "Nolan Market",
+  "date": "2026-01-16",
+  "time": "23:32",
+  "items": [
+    {
+      "name": "Eggs Dozen",
+      "price": 17.66
+    },
+    {
+      "name": "Tomato Sauce",
+      "price": 7.01
+    },
+    {
+      "name": "Cheddar Cheese",
+      "price": 12.51
+    },
+    {
+      "name": "Pasta 1lb",
+      "price": 17.75
+    },
+    {
+      "name": "Chicken Breast",
+      "price": 8.58
+    },
+    {
+      "name": "Apples 3lb",
+      "price": 4.89
+    }
+  ],
+  "subtotal": 68.4,
+  "tax": 5.99,
+  "tip": null,
+  "total": 74.39,
+  "payment_method": "Cash"
+}

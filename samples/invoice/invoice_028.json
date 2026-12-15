@@ -1,0 +1,55 @@
+{
+  "vendor_name": "Wilson, Griffin and Russell",
+  "vendor_address": "64718 Steven Islands Apt. 417, East Erin, VA 49831",
+  "invoice_number": "A44850",
+  "invoice_date": "2026-08-26",
+  "due_date": "2026-10-10",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": 1.0,
+      "unit_price": 554.78,
+      "amount": 554.78
+    },
+    {
+      "description": "Consulting hours",
+      "quantity": 5.0,
+      "unit_price": 348.33,
+      "amount": 1741.65
+    },
+    {
+      "description": "Staff training workshop",
+      "quantity": 5.0,
+      "unit_price": 688.32,
+      "amount": 3441.6
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": 1.0,
+      "unit_price": 522.85,
+      "amount": 522.85
+    },
+    {
+      "description": "Consulting hours",
+      "quantity": 10.0,
+      "unit_price": 550.28,
+      "amount": 5502.8
+    },
+    {
+      "description": "Payroll processing",
+      "quantity": 3.0,
+      "unit_price": 74.4,
+      "amount": 223.2
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": 2.0,
+      "unit_price": 182.67,
+      "amount": 365.34
+    }
+  ],
+  "subtotal": 12352.22,
+  "tax": 2470.44,
+  "total": 14822.66
+}

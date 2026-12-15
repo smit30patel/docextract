@@ -1,0 +1,70 @@
+{
+  "patient_id": "MRN-404134",
+  "collection_date": "2026-10-26",
+  "lab_name": "Ryan Labs",
+  "results": [
+    {
+      "test_name": "WBC",
+      "value": 9.2,
+      "unit": "10^3/uL",
+      "reference_range": "4.5-11.0",
+      "flag": "normal"
+    },
+    {
+      "test_name": "HDL Cholesterol",
+      "value": 50.0,
+      "unit": "mg/dL",
+      "reference_range": ">40",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Creatinine",
+      "value": 1.61,
+      "unit": "mg/dL",
+      "reference_range": "0.6-1.3",
+      "flag": "high"
+    },
+    {
+      "test_name": "TSH",
+      "value": 5.38,
+      "unit": "mIU/L",
+      "reference_range": "0.4-4.0",
+      "flag": "high"
+    },
+    {
+      "test_name": "Potassium",
+      "value": 4.2,
+      "unit": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Hemoglobin",
+      "value": 14.0,
+      "unit": "g/dL",
+      "reference_range": "13.5-17.5",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Glucose",
+      "value": 80.0,
+      "unit": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Platelets",
+      "value": 118.0,
+      "unit": "10^3/uL",
+      "reference_range": "150-400",
+      "flag": "low"
+    },
+    {
+      "test_name": "Calcium",
+      "value": 9.2,
+      "unit": "mg/dL",
+      "reference_range": "8.6-10.3",
+      "flag": "normal"
+    }
+  ]
+}

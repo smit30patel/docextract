@@ -1,0 +1,31 @@
+{
+  "vendor_name": "Garrett Ltd",
+  "vendor_address": "3777 Angela Pines Suite 706, Johnnybury, GA 04708",
+  "invoice_number": "INV-70182",
+  "invoice_date": "2026-08-17",
+  "due_date": "2026-09-16",
+  "currency": "CAD",
+  "line_items": [
+    {
+      "description": "Software license - annual",
+      "quantity": 7.5,
+      "unit_price": 607.11,
+      "amount": 4553.33
+    },
+    {
+      "description": "Staff training workshop",
+      "quantity": 3.0,
+      "unit_price": 875.04,
+      "amount": 2625.12
+    },
+    {
+      "description": "Website maintenance",
+      "quantity": 10.0,
+      "unit_price": 437.22,
+      "amount": 4372.2
+    }
+  ],
+  "subtotal": 11550.65,
+  "tax": 1155.07,
+  "total": 12705.72
+}

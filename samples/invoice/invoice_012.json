@@ -1,0 +1,253 @@
+{
+  "vendor_name": "Henderson, Brown and Suarez",
+  "vendor_address": "8466 Davila Parkways, East Scott, MT 32075",
+  "invoice_number": "A65512",
+  "invoice_date": "2026-03-27",
+  "due_date": "2026-04-10",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Shipping & handling",
+      "quantity": 5.0,
+      "unit_price": 29.44,
+      "amount": 147.2
+    },
+    {
+      "description": "Cleaning services",
+      "quantity": 1.0,
+      "unit_price": 115.24,
+      "amount": 115.24
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": 3.0,
+      "unit_price": 374.51,
+      "amount": 1123.53
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": 5.0,
+      "unit_price": 928.07,
+      "amount": 4640.35
+    },
+    {
+      "description": "Staff training workshop",
+      "quantity": 2.0,
+      "unit_price": 927.11,
+      "amount": 1854.22
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 2.0,
+      "unit_price": 395.05,
+      "amount": 790.1
+    },
+    {
+      "description": "Cleaning services",
+      "quantity": 2.0,
+      "unit_price": 293.21,
+      "amount": 586.42
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 1.0,
+      "unit_price": 536.2,
+      "amount": 536.2
+    },
+    {
+      "description": "Cleaning services",
+      "quantity": 10.0,
+      "unit_price": 392.52,
+      "amount": 3925.2
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 3.0,
+      "unit_price": 362.85,
+      "amount": 1088.55
+    },
+    {
+      "description": "Website maintenance",
+      "quantity": 1.0,
+      "unit_price": 716.31,
+      "amount": 716.31
+    },
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 3.0,
+      "unit_price": 100.78,
+      "amount": 302.34
+    },
+    {
+      "description": "Staff training workshop",
+      "quantity": 10.0,
+      "unit_price": 375.26,
+      "amount": 3752.6
+    },
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 2.0,
+      "unit_price": 300.45,
+      "amount": 600.9
+    },
+    {
+      "description": "On-site support visit",
+      "quantity": 5.0,
+      "unit_price": 228.95,
+      "amount": 1144.75
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 5.0,
+      "unit_price": 814.49,
+      "amount": 4072.45
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": 2.0,
+      "unit_price": 689.7,
+      "amount": 1379.4
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": 2.5,
+      "unit_price": 704.77,
+      "amount": 1761.93
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 7.5,
+      "unit_price": 587.09,
+      "amount": 4403.18
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": 5.0,
+      "unit_price": 776.35,
+      "amount": 3881.75
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": 7.5,
+      "unit_price": 301.24,
+      "amount": 2259.3
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 10.0,
+      "unit_price": 121.97,
+      "amount": 1219.7
+    },
+    {
+      "description": "Shipping & handling",
+      "quantity": 1.0,
+      "unit_price": 931.29,
+      "amount": 931.29
+    },
+    {
+      "description": "Data backup service",
+      "quantity": 1.0,
+      "unit_price": 931.7,
+      "amount": 931.7
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": 12.0,
+      "unit_price": 551.27,
+      "amount": 6615.24
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 1.0,
+      "unit_price": 665.49,
+      "amount": 665.49
+    },
+    {
+      "description": "Software license - annual",
+      "quantity": 2.0,
+      "unit_price": 76.69,
+      "amount": 153.38
+    },
+    {
+      "description": "On-site support visit",
+      "quantity": 1.0,
+      "unit_price": 411.78,
+      "amount": 411.78
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": 7.5,
+      "unit_price": 357.26,
+      "amount": 2679.45
+    },
+    {
+      "description": "Software license - annual",
+      "quantity": 5.0,
+      "unit_price": 232.0,
+      "amount": 1160.0
+    },
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 1.0,
+      "unit_price": 797.8,
+      "amount": 797.8
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": 3.0,
+      "unit_price": 41.57,
+      "amount": 124.71
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": 2.0,
+      "unit_price": 858.1,
+      "amount": 1716.2
+    },
+    {
+      "description": "Copy paper (case of 10)",
+      "quantity": 1.0,
+      "unit_price": 487.21,
+      "amount": 487.21
+    },
+    {
+      "description": "On-site support visit",
+      "quantity": 10.0,
+      "unit_price": 98.82,
+      "amount": 988.2
+    },
+    {
+      "description": "Website maintenance",
+      "quantity": 7.5,
+      "unit_price": 418.16,
+      "amount": 3136.2
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": 2.0,
+      "unit_price": 477.92,
+      "amount": 955.84
+    },
+    {
+      "description": "Website maintenance",
+      "quantity": 4.0,
+      "unit_price": 500.31,
+      "amount": 2001.24
+    },
+    {
+      "description": "On-site support visit",
+      "quantity": 2.5,
+      "unit_price": 574.87,
+      "amount": 1437.18
+    },
+    {
+      "description": "Logo design",
+      "quantity": 2.0,
+      "unit_price": 246.02,
+      "amount": 492.04
+    }
+  ],
+  "subtotal": 65986.57,
+  "tax": 6598.66,
+  "total": 72585.23
+}

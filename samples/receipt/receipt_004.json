@@ -1,0 +1,20 @@
+{
+  "merchant_name": "Johnson Coffee Co.",
+  "date": "2026-11-10",
+  "time": "21:52",
+  "items": [
+    {
+      "name": "Croissant",
+      "price": 18.76
+    },
+    {
+      "name": "Chai Tea",
+      "price": 9.41
+    }
+  ],
+  "subtotal": 28.17,
+  "tax": 1.69,
+  "tip": null,
+  "total": 29.86,
+  "payment_method": "Debit ****5914"
+}

@@ -1,0 +1,235 @@
+{
+  "vendor_name": "Myers-Hicks",
+  "vendor_address": "0089 Berg Canyon, North Wendy, IN 68567",
+  "invoice_number": "#75796",
+  "invoice_date": "2026-11-09",
+  "due_date": "2026-12-09",
+  "currency": "CAD",
+  "line_items": [
+    {
+      "description": "Cleaning services",
+      "quantity": 5.0,
+      "unit_price": 23.2,
+      "amount": 116.0
+    },
+    {
+      "description": "Website maintenance",
+      "quantity": 1.0,
+      "unit_price": 852.65,
+      "amount": 852.65
+    },
+    {
+      "description": "Software license - annual",
+      "quantity": 7.5,
+      "unit_price": 8.78,
+      "amount": 65.85
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": 10.0,
+      "unit_price": 42.84,
+      "amount": 428.4
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": 1.0,
+      "unit_price": 54.06,
+      "amount": 54.06
+    },
+    {
+      "description": "Copy paper (case of 10)",
+      "quantity": 2.0,
+      "unit_price": 495.27,
+      "amount": 990.54
+    },
+    {
+      "description": "Website maintenance",
+      "quantity": 1.0,
+      "unit_price": 178.21,
+      "amount": 178.21
+    },
+    {
+      "description": "Consulting hours",
+      "quantity": 2.5,
+      "unit_price": 696.16,
+      "amount": 1740.4
+    },
+    {
+      "description": "Staff training workshop",
+      "quantity": 2.0,
+      "unit_price": 34.7,
+      "amount": 69.4
+    },
+    {
+      "description": "Staff training workshop",
+      "quantity": 4.0,
+      "unit_price": 391.39,
+      "amount": 1565.56
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": 2.0,
+      "unit_price": 323.98,
+      "amount": 647.96
+    },
+    {
+      "description": "On-site support visit",
+      "quantity": 3.0,
+      "unit_price": 7.2,
+      "amount": 21.6
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": 12.0,
+      "unit_price": 360.65,
+      "amount": 4327.8
+    },
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 12.0,
+      "unit_price": 609.17,
+      "amount": 7310.04
+    },
+    {
+      "description": "Cleaning services",
+      "quantity": 1.0,
+      "unit_price": 354.2,
+      "amount": 354.2
+    },
+    {
+      "description": "Logo design",
+      "quantity": 4.0,
+      "unit_price": 110.7,
+      "amount": 442.8
+    },
+    {
+      "description": "Shipping & handling",
+      "quantity": 3.0,
+      "unit_price": 22.15,
+      "amount": 66.45
+    },
+    {
+      "description": "Website maintenance",
+      "quantity": 5.0,
+      "unit_price": 694.88,
+      "amount": 3474.4
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": 12.0,
+      "unit_price": 545.53,
+      "amount": 6546.36
+    },
+    {
+      "description": "Cleaning services",
+      "quantity": 4.0,
+      "unit_price": 875.16,
+      "amount": 3500.64
+    },
+    {
+      "description": "Consulting hours",
+      "quantity": 5.0,
+      "unit_price": 520.45,
+      "amount": 2602.25
+    },
+    {
+      "description": "On-site support visit",
+      "quantity": 12.0,
+      "unit_price": 543.73,
+      "amount": 6524.76
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 5.0,
+      "unit_price": 467.76,
+      "amount": 2338.8
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": 5.0,
+      "unit_price": 908.78,
+      "amount": 4543.9
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": 2.5,
+      "unit_price": 439.78,
+      "amount": 1099.45
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": 1.0,
+      "unit_price": 745.26,
+      "amount": 745.26
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": 5.0,
+      "unit_price": 801.6,
+      "amount": 4008.0
+    },
+    {
+      "description": "Logo design",
+      "quantity": 1.0,
+      "unit_price": 544.72,
+      "amount": 544.72
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 2.0,
+      "unit_price": 809.92,
+      "amount": 1619.84
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": 10.0,
+      "unit_price": 748.05,
+      "amount": 7480.5
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 3.0,
+      "unit_price": 59.33,
+      "amount": 177.99
+    },
+    {
+      "description": "Consulting hours",
+      "quantity": 10.0,
+      "unit_price": 946.22,
+      "amount": 9462.2
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 1.0,
+      "unit_price": 796.61,
+      "amount": 796.61
+    },
+    {
+      "description": "Cleaning services",
+      "quantity": 1.0,
+      "unit_price": 349.15,
+      "amount": 349.15
+    },
+    {
+      "description": "Staff training workshop",
+      "quantity": 1.0,
+      "unit_price": 552.73,
+      "amount": 552.73
+    },
+    {
+      "description": "Consulting hours",
+      "quantity": 10.0,
+      "unit_price": 5.16,
+      "amount": 51.6
+    },
+    {
+      "description": "Copy paper (case of 10)",
+      "quantity": 1.0,
+      "unit_price": 543.41,
+      "amount": 543.41
+    }
+  ],
+  "subtotal": 76194.49,
+  "tax": 15238.9,
+  "total": 91433.39
+}

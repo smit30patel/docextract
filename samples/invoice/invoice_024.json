@@ -1,0 +1,211 @@
+{
+  "vendor_name": "Frost, Cabrera and Williams",
+  "vendor_address": "85715 Watkins Court Apt. 664, New Keithmouth, SD 75583",
+  "invoice_number": "79234",
+  "invoice_date": "2026-08-27",
+  "due_date": "2026-10-11",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Payroll processing",
+      "quantity": 4.0,
+      "unit_price": 46.98,
+      "amount": 187.92
+    },
+    {
+      "description": "Copy paper (case of 10)",
+      "quantity": 1.0,
+      "unit_price": 486.56,
+      "amount": 486.56
+    },
+    {
+      "description": "Data backup service",
+      "quantity": 10.0,
+      "unit_price": 940.71,
+      "amount": 9407.1
+    },
+    {
+      "description": "Logo design",
+      "quantity": 5.0,
+      "unit_price": 564.89,
+      "amount": 2824.45
+    },
+    {
+      "description": "Shipping & handling",
+      "quantity": 1.0,
+      "unit_price": 376.33,
+      "amount": 376.33
+    },
+    {
+      "description": "Shipping & handling",
+      "quantity": 2.5,
+      "unit_price": 44.23,
+      "amount": 110.58
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": 3.0,
+      "unit_price": 920.56,
+      "amount": 2761.68
+    },
+    {
+      "description": "Website maintenance",
+      "quantity": 5.0,
+      "unit_price": 482.86,
+      "amount": 2414.3
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": 5.0,
+      "unit_price": 190.64,
+      "amount": 953.2
+    },
+    {
+      "description": "Staff training workshop",
+      "quantity": 3.0,
+      "unit_price": 378.22,
+      "amount": 1134.66
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": 1.0,
+      "unit_price": 340.97,
+      "amount": 340.97
+    },
+    {
+      "description": "Payroll processing",
+      "quantity": 7.5,
+      "unit_price": 838.73,
+      "amount": 6290.48
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": 3.0,
+      "unit_price": 177.24,
+      "amount": 531.72
+    },
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 1.0,
+      "unit_price": 866.65,
+      "amount": 866.65
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 4.0,
+      "unit_price": 922.87,
+      "amount": 3691.48
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": 1.0,
+      "unit_price": 169.02,
+      "amount": 169.02
+    },
+    {
+      "description": "Cleaning services",
+      "quantity": 4.0,
+      "unit_price": 720.99,
+      "amount": 2883.96
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": 3.0,
+      "unit_price": 379.59,
+      "amount": 1138.77
+    },
+    {
+      "description": "Staff training workshop",
+      "quantity": 2.0,
+      "unit_price": 53.79,
+      "amount": 107.58
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 1.0,
+      "unit_price": 301.06,
+      "amount": 301.06
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": 2.5,
+      "unit_price": 570.57,
+      "amount": 1426.43
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": 4.0,
+      "unit_price": 895.16,
+      "amount": 3580.64
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": 5.0,
+      "unit_price": 756.99,
+      "amount": 3784.95
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": 1.0,
+      "unit_price": 95.77,
+      "amount": 95.77
+    },
+    {
+      "description": "Staff training workshop",
+      "quantity": 4.0,
+      "unit_price": 797.99,
+      "amount": 3191.96
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": 7.5,
+      "unit_price": 751.42,
+      "amount": 5635.65
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": 5.0,
+      "unit_price": 250.94,
+      "amount": 1254.7
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": 10.0,
+      "unit_price": 679.64,
+      "amount": 6796.4
+    },
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 12.0,
+      "unit_price": 187.88,
+      "amount": 2254.56
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": 4.0,
+      "unit_price": 671.16,
+      "amount": 2684.64
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": 1.0,
+      "unit_price": 233.06,
+      "amount": 233.06
+    },
+    {
+      "description": "Shipping & handling",
+      "quantity": 1.0,
+      "unit_price": 75.85,
+      "amount": 75.85
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": 1.0,
+      "unit_price": 396.74,
+      "amount": 396.74
+    }
+  ],
+  "subtotal": 68389.82,
+  "tax": 3419.49,
+  "total": 71809.31
+}

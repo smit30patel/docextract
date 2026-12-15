@@ -1,0 +1,40 @@
+{
+  "merchant_name": "Shea Market",
+  "date": "2026-01-31",
+  "time": "04:33",
+  "items": [
+    {
+      "name": "Pasta 1lb",
+      "price": 9.85
+    },
+    {
+      "name": "Cheddar Cheese",
+      "price": 21.12
+    },
+    {
+      "name": "Sourdough Bread",
+      "price": 14.98
+    },
+    {
+      "name": "Greek Yogurt",
+      "price": 13.13
+    },
+    {
+      "name": "Orange Juice",
+      "price": 14.11
+    },
+    {
+      "name": "Chicken Breast",
+      "price": 22.46
+    },
+    {
+      "name": "Tomato Sauce",
+      "price": 21.4
+    }
+  ],
+  "subtotal": 117.05,
+  "tax": 10.24,
+  "tip": null,
+  "total": 127.29,
+  "payment_method": "Debit ****2308"
+}

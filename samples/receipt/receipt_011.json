@@ -1,0 +1,32 @@
+{
+  "merchant_name": "Everett Electronics",
+  "date": "2026-10-04",
+  "time": "23:21",
+  "items": [
+    {
+      "name": "Sticky Notes",
+      "price": 44.5
+    },
+    {
+      "name": "USB-C Cable",
+      "price": 27.51
+    },
+    {
+      "name": "Gel Pens 4pk",
+      "price": 4.85
+    },
+    {
+      "name": "AA Batteries 8pk",
+      "price": 49.71
+    },
+    {
+      "name": "Notebook",
+      "price": 45.38
+    }
+  ],
+  "subtotal": 171.95,
+  "tax": 12.47,
+  "tip": null,
+  "total": 184.42,
+  "payment_method": "Debit ****6575"
+}

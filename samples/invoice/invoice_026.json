@@ -1,0 +1,49 @@
+{
+  "vendor_name": "Hamilton, Chambers and Conner",
+  "vendor_address": "898 Carla Shoal, Port William, OK 90527",
+  "invoice_number": "#87597",
+  "invoice_date": "2026-08-07",
+  "due_date": "2026-08-21",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Software license - annual",
+      "quantity": 5.0,
+      "unit_price": 223.05,
+      "amount": 1115.25
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": 2.0,
+      "unit_price": 570.62,
+      "amount": 1141.24
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": 1.0,
+      "unit_price": 568.95,
+      "amount": 568.95
+    },
+    {
+      "description": "Logo design",
+      "quantity": 12.0,
+      "unit_price": 464.26,
+      "amount": 5571.12
+    },
+    {
+      "description": "Shipping & handling",
+      "quantity": 2.0,
+      "unit_price": 582.58,
+      "amount": 1165.16
+    },
+    {
+      "description": "Bookkeeping services",
+      "quantity": 2.0,
+      "unit_price": 481.05,
+      "amount": 962.1
+    }
+  ],
+  "subtotal": 10523.82,
+  "tax": 1052.38,
+  "total": 11576.2
+}

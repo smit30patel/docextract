@@ -1,0 +1,42 @@
+{
+  "patient_id": "MRN-792273",
+  "collection_date": "2026-02-23",
+  "lab_name": "Wilkins Labs",
+  "results": [
+    {
+      "test_name": "HDL Cholesterol",
+      "value": 44.0,
+      "unit": "mg/dL",
+      "reference_range": ">40",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Platelets",
+      "value": 268.0,
+      "unit": "10^3/uL",
+      "reference_range": "150-400",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Triglycerides",
+      "value": 62.0,
+      "unit": "mg/dL",
+      "reference_range": "<150",
+      "flag": "normal"
+    },
+    {
+      "test_name": "TSH",
+      "value": 0.77,
+      "unit": "mIU/L",
+      "reference_range": "0.4-4.0",
+      "flag": "normal"
+    },
+    {
+      "test_name": "WBC",
+      "value": 12.6,
+      "unit": "10^3/uL",
+      "reference_range": "4.5-11.0",
+      "flag": "high"
+    }
+  ]
+}

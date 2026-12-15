@@ -1,0 +1,36 @@
+{
+  "merchant_name": "Hudson Bistro",
+  "date": "2026-06-06",
+  "time": "21:56",
+  "items": [
+    {
+      "name": "Iced Tea",
+      "price": 15.04
+    },
+    {
+      "name": "Caesar Salad",
+      "price": 23.12
+    },
+    {
+      "name": "Burger & Fries",
+      "price": 13.37
+    },
+    {
+      "name": "Pasta Carbonara",
+      "price": 17.54
+    },
+    {
+      "name": "Fish Tacos",
+      "price": 7.51
+    },
+    {
+      "name": "Tiramisu",
+      "price": 4.2
+    }
+  ],
+  "subtotal": 80.78,
+  "tax": 7.07,
+  "tip": 12.12,
+  "total": 99.97,
+  "payment_method": "Mastercard ****9056"
+}

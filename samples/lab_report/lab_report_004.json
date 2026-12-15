@@ -1,0 +1,56 @@
+{
+  "patient_id": "MRN-829249",
+  "collection_date": "2026-01-12",
+  "lab_name": "Phillips Diagnostics",
+  "results": [
+    {
+      "test_name": "Platelets",
+      "value": 294.0,
+      "unit": "10^3/uL",
+      "reference_range": "150-400",
+      "flag": "normal"
+    },
+    {
+      "test_name": "TSH",
+      "value": 3.01,
+      "unit": "mIU/L",
+      "reference_range": "0.4-4.0",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Triglycerides",
+      "value": 166.0,
+      "unit": "mg/dL",
+      "reference_range": "<150",
+      "flag": "high"
+    },
+    {
+      "test_name": "Total Cholesterol",
+      "value": 161.0,
+      "unit": "mg/dL",
+      "reference_range": "<200",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Hemoglobin",
+      "value": 16.0,
+      "unit": "g/dL",
+      "reference_range": "13.5-17.5",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Potassium",
+      "value": 5.6,
+      "unit": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "high"
+    },
+    {
+      "test_name": "WBC",
+      "value": 8.9,
+      "unit": "10^3/uL",
+      "reference_range": "4.5-11.0",
+      "flag": "normal"
+    }
+  ]
+}

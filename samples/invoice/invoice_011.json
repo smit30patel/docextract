@@ -1,0 +1,43 @@
+{
+  "vendor_name": "Ortiz-Carter",
+  "vendor_address": "3985 Hines Drive, Port Jeffreyview, PA 89698",
+  "invoice_number": "A66928",
+  "invoice_date": "2026-04-01",
+  "due_date": "2026-05-16",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Network switch 24-port",
+      "quantity": 5.0,
+      "unit_price": 382.69,
+      "amount": 1913.45
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": 7.5,
+      "unit_price": 134.26,
+      "amount": 1006.95
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": 2.5,
+      "unit_price": 500.24,
+      "amount": 1250.6
+    },
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 7.5,
+      "unit_price": 278.91,
+      "amount": 2091.83
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": 1.0,
+      "unit_price": 719.27,
+      "amount": 719.27
+    }
+  ],
+  "subtotal": 6982.1,
+  "tax": 506.2,
+  "total": 7488.3
+}

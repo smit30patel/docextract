@@ -1,0 +1,20 @@
+{
+  "merchant_name": "Martinez Coffee Co.",
+  "date": "2026-03-29",
+  "time": "01:35",
+  "items": [
+    {
+      "name": "Avocado Toast",
+      "price": 23.57
+    },
+    {
+      "name": "Cold Brew",
+      "price": 10.03
+    }
+  ],
+  "subtotal": 33.6,
+  "tax": 2.02,
+  "tip": null,
+  "total": 35.62,
+  "payment_method": "Debit ****9395"
+}

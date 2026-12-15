@@ -1,0 +1,31 @@
+{
+  "vendor_name": "Martinez Group",
+  "vendor_address": "29440 Edwin Points Apt. 129, Austintown, ME 12508",
+  "invoice_number": "INV-20960",
+  "invoice_date": "2026-06-17",
+  "due_date": "2026-07-17",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Software license - annual",
+      "quantity": 1.0,
+      "unit_price": 740.46,
+      "amount": 740.46
+    },
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 1.0,
+      "unit_price": 599.69,
+      "amount": 599.69
+    },
+    {
+      "description": "Shipping & handling",
+      "quantity": 2.5,
+      "unit_price": 271.0,
+      "amount": 677.5
+    }
+  ],
+  "subtotal": 2017.65,
+  "tax": 0.0,
+  "total": 2017.65
+}

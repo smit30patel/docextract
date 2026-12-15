@@ -1,0 +1,28 @@
+{
+  "merchant_name": "Kemp Electronics",
+  "date": "2026-03-25",
+  "time": "02:47",
+  "items": [
+    {
+      "name": "Desk Lamp",
+      "price": 57.13
+    },
+    {
+      "name": "USB-C Cable",
+      "price": 30.62
+    },
+    {
+      "name": "AA Batteries 8pk",
+      "price": 25.4
+    },
+    {
+      "name": "Notebook",
+      "price": 14.88
+    }
+  ],
+  "subtotal": 128.03,
+  "tax": 7.68,
+  "tip": null,
+  "total": 135.71,
+  "payment_method": "Visa ****4153"
+}

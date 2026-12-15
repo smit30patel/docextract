@@ -1,0 +1,20 @@
+{
+  "merchant_name": "Williams Bistro",
+  "date": "2026-09-26",
+  "time": "14:42",
+  "items": [
+    {
+      "name": "Margherita Pizza",
+      "price": 13.98
+    },
+    {
+      "name": "Craft Beer",
+      "price": 18.42
+    }
+  ],
+  "subtotal": 32.4,
+  "tax": 2.67,
+  "tip": 6.48,
+  "total": 41.55,
+  "payment_method": "Visa ****4469"
+}

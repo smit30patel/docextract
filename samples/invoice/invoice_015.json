@@ -1,0 +1,49 @@
+{
+  "vendor_name": "Silva, Lee and Burton",
+  "vendor_address": "80781 Singh Roads, Port Patrickland, CA 89514",
+  "invoice_number": "INV-10116",
+  "invoice_date": "2026-07-02",
+  "due_date": "2026-07-17",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Data backup service",
+      "quantity": 2.5,
+      "unit_price": 23.14,
+      "amount": 57.85
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": 7.5,
+      "unit_price": 276.51,
+      "amount": 2073.83
+    },
+    {
+      "description": "Consulting hours",
+      "quantity": 7.5,
+      "unit_price": 883.66,
+      "amount": 6627.45
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": 7.5,
+      "unit_price": 463.62,
+      "amount": 3477.15
+    },
+    {
+      "description": "Data backup service",
+      "quantity": 12.0,
+      "unit_price": 270.96,
+      "amount": 3251.52
+    },
+    {
+      "description": "On-site support visit",
+      "quantity": 7.5,
+      "unit_price": 551.42,
+      "amount": 4135.65
+    }
+  ],
+  "subtotal": 19623.45,
+  "tax": 1962.35,
+  "total": 21585.8
+}

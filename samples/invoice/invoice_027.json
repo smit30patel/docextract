@@ -1,0 +1,49 @@
+{
+  "vendor_name": "Rush, Decker and Solis",
+  "vendor_address": "4017 Morgan Station Apt. 040, New Nicholas, FM 26960",
+  "invoice_number": "A27106",
+  "invoice_date": "2026-08-01",
+  "due_date": "2026-09-15",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Laptop docking station",
+      "quantity": 4.0,
+      "unit_price": 762.43,
+      "amount": 3049.72
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": 10.0,
+      "unit_price": 279.73,
+      "amount": 2797.3
+    },
+    {
+      "description": "Software license - annual",
+      "quantity": 10.0,
+      "unit_price": 49.91,
+      "amount": 499.1
+    },
+    {
+      "description": "Software license - annual",
+      "quantity": 7.5,
+      "unit_price": 31.17,
+      "amount": 233.78
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": 7.5,
+      "unit_price": 9.11,
+      "amount": 68.33
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": 2.5,
+      "unit_price": 361.67,
+      "amount": 904.18
+    }
+  ],
+  "subtotal": 7552.41,
+  "tax": 604.19,
+  "total": 8156.6
+}

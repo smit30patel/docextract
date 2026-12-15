@@ -1,0 +1,77 @@
+{
+  "patient_id": "PT-425442",
+  "collection_date": "2026-02-24",
+  "lab_name": "Leonard Clinical Laboratory",
+  "results": [
+    {
+      "test_name": "Triglycerides",
+      "value": 86.0,
+      "unit": "mg/dL",
+      "reference_range": "<150",
+      "flag": "normal"
+    },
+    {
+      "test_name": "HDL Cholesterol",
+      "value": 64.0,
+      "unit": "mg/dL",
+      "reference_range": ">40",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Potassium",
+      "value": 4.1,
+      "unit": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "normal"
+    },
+    {
+      "test_name": "WBC",
+      "value": 10.0,
+      "unit": "10^3/uL",
+      "reference_range": "4.5-11.0",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Sodium",
+      "value": 143.0,
+      "unit": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Total Cholesterol",
+      "value": 180.0,
+      "unit": "mg/dL",
+      "reference_range": "<200",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Platelets",
+      "value": 81.0,
+      "unit": "10^3/uL",
+      "reference_range": "150-400",
+      "flag": "low"
+    },
+    {
+      "test_name": "Glucose",
+      "value": 95.0,
+      "unit": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "normal"
+    },
+    {
+      "test_name": "TSH",
+      "value": 4.68,
+      "unit": "mIU/L",
+      "reference_range": "0.4-4.0",
+      "flag": "high"
+    },
+    {
+      "test_name": "Hemoglobin",
+      "value": 12.5,
+      "unit": "g/dL",
+      "reference_range": "13.5-17.5",
+      "flag": "low"
+    }
+  ]
+}

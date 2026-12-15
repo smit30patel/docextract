@@ -1,0 +1,40 @@
+{
+  "merchant_name": "Rios Bistro",
+  "date": "2026-01-08",
+  "time": "17:15",
+  "items": [
+    {
+      "name": "Soda",
+      "price": 3.04
+    },
+    {
+      "name": "Craft Beer",
+      "price": 15.15
+    },
+    {
+      "name": "Garlic Bread",
+      "price": 10.69
+    },
+    {
+      "name": "Caesar Salad",
+      "price": 11.64
+    },
+    {
+      "name": "Pasta Carbonara",
+      "price": 13.69
+    },
+    {
+      "name": "Margherita Pizza",
+      "price": 6.27
+    },
+    {
+      "name": "Iced Tea",
+      "price": 13.13
+    }
+  ],
+  "subtotal": 73.61,
+  "tax": 6.07,
+  "tip": 11.04,
+  "total": 90.72,
+  "payment_method": "Cash"
+}

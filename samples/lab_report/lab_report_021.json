@@ -1,0 +1,42 @@
+{
+  "patient_id": "PT-664644",
+  "collection_date": "2026-07-15",
+  "lab_name": "Johnson Clinical Laboratory",
+  "results": [
+    {
+      "test_name": "Triglycerides",
+      "value": 192.0,
+      "unit": "mg/dL",
+      "reference_range": "<150",
+      "flag": "high"
+    },
+    {
+      "test_name": "Potassium",
+      "value": 4.0,
+      "unit": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Hemoglobin",
+      "value": 14.9,
+      "unit": "g/dL",
+      "reference_range": "13.5-17.5",
+      "flag": "normal"
+    },
+    {
+      "test_name": "TSH",
+      "value": 0.63,
+      "unit": "mIU/L",
+      "reference_range": "0.4-4.0",
+      "flag": "normal"
+    },
+    {
+      "test_name": "Calcium",
+      "value": 9.1,
+      "unit": "mg/dL",
+      "reference_range": "8.6-10.3",
+      "flag": "normal"
+    }
+  ]
+}
