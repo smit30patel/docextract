@@ -240,7 +240,7 @@ Every run is saved with its git commit and settings in `evals/results/`, so any 
 - **Synthetic data with exact answers.** No customer documents, fully reproducible, and the generator is in the repo.
 - **Guardrails before going public.** A daily spending cap, per-visitor rate limits, file checks and webhook protection, because a public demo with an AI bill attached is an invitation.
 
-Every decision, one line each: [DECISIONS.md](DECISIONS.md).
+How it was built, milestone by milestone: [DECISIONS.md](DECISIONS.md).
 
 ---
 
