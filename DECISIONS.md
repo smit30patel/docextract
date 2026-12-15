@@ -108,3 +108,10 @@ One line each: what was decided and why.
 - **One-click "Confirm" on flagged fields:** on scans, correct values read from the image are often flagged (known trade-off). Confirm records the reviewer's check (logged, confidence 1.0) without making them retype the value. The approval summary counts confirmations separately from corrections.
 - **README GIF recorded with Playwright and converted with ffmpeg:** repeatable, and the same script can re-record it after UI changes.
 - **Uploads stay on the container's disk:** fine for a demo with an ephemeral disk; object storage is listed as the first production change.
+
+## After launch: speed and extra fields
+- **One Tesseract pass instead of two:** text is rebuilt from `image_to_data` (which also gives the word confidences). Same output, half the OCR time.
+- **`OMP_THREAD_LIMIT=1` in the Docker image:** on Render's free 0.1 CPU, Tesseract's threads fought over the CPU. One thread was twice as fast (60 s → 31 s on a 12 MP photo, measured with `docker run --cpus=0.1`).
+- **OCR scans at 200 dpi, not 300:** measured OCR coverage on the 18 scans went up (90.8% → 92.2%) and it's faster. Shrink photos over 6 MP before OCR. Together: a 12 MP photo went from 60 s to 15 s on a Render-sized CPU.
+- **`other_details` (label + value list) on every template:** real documents carry facts the template doesn't name (cashier, store #, order #). A catch-all list keeps the schema strict while capturing them. Values are checked against the page like any field; labels aren't, because "Phone" may be printed as "Tel". The eval doesn't grade them (there's no answer key for free-form extras). Prompt is now v3.
+- **Checked on the 18 scanned docs:** field accuracy unchanged at 99.8% (94.4% fully correct), and fewer false flags. Cost per document rose from about $0.0007 to $0.0011, because the model writes more (the extra details and their certainty).

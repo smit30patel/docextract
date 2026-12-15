@@ -19,6 +19,9 @@ COPY backend/ .
 COPY samples/ /samples/
 COPY evals/results/ /evals/results/
 ENV SAMPLES_DIR=/samples EVALS_RESULTS_DIR=/evals/results
+# Tesseract's multithreading thrashes on small shared CPUs (Render free = 0.1 CPU) and was
+# twice as slow there. One thread is faster on any server this runs on.
+ENV OMP_THREAD_LIMIT=1
 
 EXPOSE 8000
 # Apply migrations, then serve. Render/Fly set $PORT; locally it defaults to 8000.

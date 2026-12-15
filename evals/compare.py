@@ -57,10 +57,16 @@ class FieldResult:
     correct: bool
 
 
+# Free-form extras ("Cashier: Maria") have no answer key, so they're not graded.
+UNGRADED_KEYS = {"other_details"}
+
+
 def _walk(pred: Any, truth: Any, path: str, out: list[FieldResult]) -> None:
     if isinstance(truth, dict):
         pred = pred if isinstance(pred, dict) else {}
         for key, t in truth.items():
+            if not path and key in UNGRADED_KEYS:
+                continue
             _walk(pred.get(key), t, f"{path}.{key}" if path else key, out)
     elif isinstance(truth, list):
         pred = pred if isinstance(pred, list) else []

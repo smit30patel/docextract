@@ -41,7 +41,11 @@ def test_schema_top_level_fields_match_spec():
         "subtotal",
         "tax",
         "total",
+        "other_details",
     ]
+    for doc_type in DOC_TYPES:
+        other = llm_json_schema(doc_type)["properties"]["other_details"]
+        assert list(other["items"]["properties"]) == ["label", "value"]
     lab_item = llm_json_schema("lab_report")["properties"]["results"]["items"]
     flag = lab_item["properties"]["flag"]
     assert {"enum": ["low", "normal", "high"], "type": "string"} in flag["anyOf"]

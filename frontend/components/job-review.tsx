@@ -43,12 +43,17 @@ const STATUS_LABEL: Record<JobStatus, string> = {
 function pollInterval(job: Job | undefined): number {
   if (!job || WORKING.includes(job.status)) return POLL_MS;
   // After approval, keep polling briefly until the webhook delivery is recorded.
-  if (job.status === "approved" && job.webhook_url && job.webhooks.length === 0) return POLL_MS;
+  if (job.status === "approved" && job.webhook_url && job.webhooks.length === 0)
+    return POLL_MS;
   return 0;
 }
 
 export function JobReview({ id }: { id: number }) {
-  const { data: job, error, mutate } = useSWR<Job>(`/api/jobs/${id}`, fetcher, {
+  const {
+    data: job,
+    error,
+    mutate,
+  } = useSWR<Job>(`/api/jobs/${id}`, fetcher, {
     refreshInterval: pollInterval,
     revalidateOnFocus: false,
   });
@@ -60,7 +65,9 @@ export function JobReview({ id }: { id: number }) {
     return (
       <Centered>
         <CircleAlert className="size-8 text-red-600" />
-        <p className="font-medium">{error.status === 404 ? "Job not found" : error.message}</p>
+        <p className="font-medium">
+          {error.status === 404 ? "Job not found" : error.message}
+        </p>
         <Link href="/" className="text-sm text-primary hover:underline">
           Back to the start
         </Link>
@@ -70,7 +77,8 @@ export function JobReview({ id }: { id: number }) {
   if (!job) return <ReviewSkeleton />;
 
   const editable = job.status === "needs_review";
-  const selectedValue = selected && job.data ? valueAt(job.data, selected) : undefined;
+  const selectedValue =
+    selected && job.data ? valueAt(job.data, selected) : undefined;
 
   async function approve() {
     setApproving(true);
@@ -78,7 +86,9 @@ export function JobReview({ id }: { id: number }) {
       const updated = await approveJob(job!.id);
       mutate(updated, { revalidate: false });
       toast.success("Approved", {
-        description: updated.webhook_url ? "Sending the data to your webhook…" : undefined,
+        description: updated.webhook_url
+          ? "Sending the data to your webhook…"
+          : undefined,
       });
     } catch (e) {
       toast.error(e instanceof Error ? e.message : "Could not approve");
@@ -106,7 +116,9 @@ export function JobReview({ id }: { id: number }) {
           <ArrowLeft className="size-4" /> Back
         </Link>
         <div className="mx-2 h-5 w-px bg-border" />
-        <h1 className="truncate text-lg font-semibold">{job.document.filename}</h1>
+        <h1 className="truncate text-lg font-semibold">
+          {job.document.filename}
+        </h1>
         <span className="rounded-md bg-muted px-2 py-0.5 text-xs text-muted-foreground">
           {DOC_TYPE_LABELS[job.document.doc_type]}
         </span>
@@ -120,7 +132,11 @@ export function JobReview({ id }: { id: number }) {
             disabled={!editable || approving}
             data-testid="approve"
           >
-            {approving ? <Loader2 className="animate-spin" /> : <CheckCircle2 />}
+            {approving ? (
+              <Loader2 className="animate-spin" />
+            ) : (
+              <CheckCircle2 />
+            )}
             {job.status === "approved" ? "Approved" : "Approve"}
           </Button>
         </div>
@@ -143,7 +159,10 @@ export function JobReview({ id }: { id: number }) {
             <div className="rounded-lg border border-red-200 bg-red-50 p-4 text-sm">
               <p className="font-medium text-red-800">Extraction failed</p>
               <p className="mt-1 text-red-700">{job.error}</p>
-              <Link href="/" className="mt-3 inline-block text-primary hover:underline">
+              <Link
+                href="/"
+                className="mt-3 inline-block text-primary hover:underline"
+              >
                 Try another document
               </Link>
             </div>
@@ -156,7 +175,9 @@ export function JobReview({ id }: { id: number }) {
                 <h2 className="text-sm font-medium">
                   Extracted fields{" "}
                   {editable && (
-                    <span className="font-normal text-muted-foreground">· click a value to edit</span>
+                    <span className="font-normal text-muted-foreground">
+                      · click a value to edit
+                    </span>
                   )}
                 </h2>
                 <div className="flex rounded-lg bg-muted p-0.5 text-xs">
@@ -172,7 +193,9 @@ export function JobReview({ id }: { id: number }) {
                           : "text-muted-foreground hover:text-foreground",
                       )}
                     >
-                      {only ? `Needs review (${job.needs_review.length})` : "All fields"}
+                      {only
+                        ? `Needs review (${job.needs_review.length})`
+                        : "All fields"}
                     </button>
                   ))}
                 </div>
@@ -207,8 +230,10 @@ function StatusPill({ status }: { status: JobStatus }) {
   const styles: Record<JobStatus, string> = {
     queued: "bg-muted text-muted-foreground",
     processing: "bg-accent text-accent-foreground",
-    needs_review: "bg-amber-50 text-amber-800 ring-1 ring-inset ring-amber-600/25",
-    approved: "bg-emerald-50 text-emerald-700 ring-1 ring-inset ring-emerald-600/20",
+    needs_review:
+      "bg-amber-50 text-amber-800 ring-1 ring-inset ring-amber-600/25",
+    approved:
+      "bg-emerald-50 text-emerald-700 ring-1 ring-inset ring-emerald-600/20",
     failed: "bg-red-50 text-red-700 ring-1 ring-inset ring-red-600/20",
   };
   return (
@@ -230,7 +255,10 @@ function Working({ job }: { job: Job }) {
   const [elapsed, setElapsed] = useState(0);
   useEffect(() => {
     const start = Date.now();
-    const t = setInterval(() => setElapsed(Math.floor((Date.now() - start) / 1000)), 500);
+    const t = setInterval(
+      () => setElapsed(Math.floor((Date.now() - start) / 1000)),
+      500,
+    );
     return () => clearInterval(t);
   }, []);
   const steps = [
@@ -238,12 +266,16 @@ function Working({ job }: { job: Job }) {
     "Extracting fields with the model",
     "Checking totals, dates and ranges; scoring confidence",
   ];
-  const active = job.status === "queued" ? 0 : Math.min(1 + Math.floor(elapsed / 4), 2);
+  const active =
+    job.status === "queued" ? 0 : Math.min(1 + Math.floor(elapsed / 4), 2);
+  const isPhoto = /\.(png|jpe?g)$/i.test(job.document.filename);
   return (
     <div className="rounded-lg border bg-card p-5">
       <div className="mb-4 flex items-center justify-between">
         <p className="font-medium">Working on it…</p>
-        <span className="text-sm tabular-nums text-muted-foreground">{elapsed}s</span>
+        <span className="text-sm tabular-nums text-muted-foreground">
+          {elapsed}s
+        </span>
       </div>
       <ol className="space-y-3">
         {steps.map((s, i) => (
@@ -255,11 +287,17 @@ function Working({ job }: { job: Job }) {
             ) : (
               <span className="size-4 rounded-full border" />
             )}
-            <span className={i > active ? "text-muted-foreground" : undefined}>{s}</span>
+            <span className={i > active ? "text-muted-foreground" : undefined}>
+              {s}
+            </span>
           </li>
         ))}
       </ol>
-      <p className="mt-4 text-xs text-muted-foreground">Usually 4 to 10 seconds.</p>
+      <p className="mt-4 text-xs text-muted-foreground">
+        {isPhoto || elapsed > 10
+          ? "Photos and scans take longer here, often 20 to 40 seconds. Reading text from an image (OCR) runs on this demo's free server, which gets a tenth of a CPU. On a normal server it takes a few seconds."
+          : "Usually 4 to 10 seconds."}
+      </p>
     </div>
   );
 }
@@ -276,7 +314,9 @@ function Summary({ job }: { job: Job }) {
     },
     {
       label: "Checks",
-      value: job.validation?.passed ? "All pass" : `${(job.validation?.checks ?? []).filter((c) => !c.passed).length} failing`,
+      value: job.validation?.passed
+        ? "All pass"
+        : `${(job.validation?.checks ?? []).filter((c) => !c.passed).length} failing`,
       tone: job.validation?.passed ? "text-emerald-700" : "text-red-700",
     },
     { label: "Cost", value: usd(job.cost_usd) },
@@ -288,7 +328,9 @@ function Summary({ job }: { job: Job }) {
         {stats.map((s) => (
           <div key={s.label} className="px-4 py-3">
             <div className="text-xs text-muted-foreground">{s.label}</div>
-            <div className={cn("mt-0.5 font-semibold tabular-nums", s.tone)}>{s.value}</div>
+            <div className={cn("mt-0.5 font-semibold tabular-nums", s.tone)}>
+              {s.value}
+            </div>
           </div>
         ))}
       </div>
@@ -298,7 +340,8 @@ function Summary({ job }: { job: Job }) {
         </span>
         <span>Prompt {job.prompt_version}</span>
         <span>
-          {job.pages?.length ?? 0} page{(job.pages?.length ?? 0) === 1 ? "" : "s"}
+          {job.pages?.length ?? 0} page
+          {(job.pages?.length ?? 0) === 1 ? "" : "s"}
         </span>
         {ocr && (
           <span className="inline-flex items-center gap-1 text-primary">
@@ -317,8 +360,11 @@ function Summary({ job }: { job: Job }) {
 
 function ApprovedBanner({ job }: { job: Job }) {
   const hook = job.webhooks[0];
-  const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b);
-  const changed = job.corrections.filter((c) => !same(c.old_value, c.new_value)).length;
+  const same = (a: unknown, b: unknown) =>
+    JSON.stringify(a) === JSON.stringify(b);
+  const changed = job.corrections.filter(
+    (c) => !same(c.old_value, c.new_value),
+  ).length;
   const confirmed = job.corrections.length - changed;
   return (
     <div className="flex items-start gap-3 rounded-lg border border-emerald-200 bg-emerald-50 p-4 text-sm">
@@ -326,7 +372,8 @@ function ApprovedBanner({ job }: { job: Job }) {
       <div>
         <p className="font-medium text-emerald-800">
           Approved with {changed} correction{changed === 1 ? "" : "s"}
-          {confirmed > 0 && ` and ${confirmed} value${confirmed === 1 ? "" : "s"} confirmed`}
+          {confirmed > 0 &&
+            ` and ${confirmed} value${confirmed === 1 ? "" : "s"} confirmed`}
         </p>
         {job.webhook_url ? (
           <p className="mt-1 flex items-center gap-1.5 text-emerald-800/80">
@@ -339,8 +386,8 @@ function ApprovedBanner({ job }: { job: Job }) {
           </p>
         ) : (
           <p className="mt-1 text-emerald-800/80">
-            The data is locked. Use Copy JSON, or add a webhook on upload to have it sent
-            automatically.
+            The data is locked. Use Copy JSON, or add a webhook on upload to
+            have it sent automatically.
           </p>
         )}
         {job.corrections.length > 0 && (
@@ -364,9 +411,13 @@ function ValidationList({ job }: { job: Job }) {
   const checks = job.validation?.checks ?? [];
   if (!checks.length) return null;
   return (
-    <details className="rounded-lg border bg-card text-sm" open={!job.validation?.passed}>
+    <details
+      className="rounded-lg border bg-card text-sm"
+      open={!job.validation?.passed}
+    >
       <summary className="cursor-pointer px-4 py-2.5 font-medium">
-        Business rules ({checks.filter((c) => c.passed).length}/{checks.length} pass)
+        Business rules ({checks.filter((c) => c.passed).length}/{checks.length}{" "}
+        pass)
       </summary>
       <ul className="divide-y border-t">
         {checks.map((c, i) => (
@@ -378,8 +429,13 @@ function ValidationList({ job }: { job: Job }) {
             )}
             <div>
               <span className="font-mono text-xs">{c.rule}</span>
-              <span className="text-muted-foreground"> · {c.fields.join(", ")}</span>
-              {!c.passed && c.message && <p className="text-red-700">{c.message}</p>}
+              <span className="text-muted-foreground">
+                {" "}
+                · {c.fields.join(", ")}
+              </span>
+              {!c.passed && c.message && (
+                <p className="text-red-700">{c.message}</p>
+              )}
             </div>
           </li>
         ))}

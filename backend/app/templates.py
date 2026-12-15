@@ -20,6 +20,22 @@ class _Strict(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
 
+class OtherDetail(_Strict):
+    label: str | None = None
+    value: str | None = None
+
+
+OTHER_DETAILS_HELP = (
+    "Anything else printed that the fields above don't cover, e.g. cashier, store or register "
+    "number, order number, customer ID, account number, terms, website. Label and value as "
+    "printed. Empty list if there is nothing else."
+)
+
+
+def _other_details() -> Any:
+    return Field(default_factory=list, description=OTHER_DETAILS_HELP)
+
+
 # ---------- invoice ----------
 class InvoiceLineItem(_Strict):
     description: str | None = None
@@ -39,6 +55,7 @@ class Invoice(_Strict):
     subtotal: float | None = None
     tax: float | None = None
     total: float | None = None
+    other_details: list[OtherDetail] = _other_details()
 
 
 # ---------- receipt ----------
@@ -57,6 +74,7 @@ class Receipt(_Strict):
     tip: float | None = None
     total: float | None = None
     payment_method: str | None = Field(None, description="e.g. 'Visa ****1234', 'Cash'")
+    other_details: list[OtherDetail] = _other_details()
 
 
 # ---------- lab report (synthetic, generic, not medical advice) ----------
@@ -73,6 +91,7 @@ class LabReport(_Strict):
     collection_date: str | None = Field(None, description="ISO date YYYY-MM-DD")
     lab_name: str | None = None
     results: list[LabResult] = Field(default_factory=list)
+    other_details: list[OtherDetail] = _other_details()
 
 
 TEMPLATES: dict[str, type[_Strict]] = {

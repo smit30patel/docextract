@@ -8,8 +8,19 @@ import { Input } from "@/components/ui/input";
 import { ConfidenceBadge, ValidationIcon } from "@/components/confidence-badge";
 import { cn } from "@/lib/utils";
 import { updateField, type Job, type Json } from "@/lib/api";
-import { displayValue, fieldLabel, parseInput, REVIEW_THRESHOLD } from "@/lib/format";
-import { CHOICES, FIELD_HINTS, NUMBER_FIELDS, sections, type FieldRow } from "@/lib/fields";
+import {
+  displayValue,
+  fieldLabel,
+  parseInput,
+  REVIEW_THRESHOLD,
+} from "@/lib/format";
+import {
+  CHOICES,
+  FIELD_HINTS,
+  NUMBER_FIELDS,
+  sections,
+  type FieldRow,
+} from "@/lib/fields";
 
 interface Props {
   job: Job;
@@ -20,12 +31,21 @@ interface Props {
   onUpdated: (job: Job) => void;
 }
 
-export function FieldsPanel({ job, editable, onlyFlagged, selected, onSelect, onUpdated }: Props) {
+export function FieldsPanel({
+  job,
+  editable,
+  onlyFlagged,
+  selected,
+  onSelect,
+  onUpdated,
+}: Props) {
   if (!job.data) return null;
   const flagged = new Set(job.needs_review);
   const failedChecks = (job.validation?.checks ?? []).filter((c) => !c.passed);
   const messagesFor = (path: string) =>
-    failedChecks.filter((c) => c.fields.includes(path)).map((c) => c.message || c.rule);
+    failedChecks
+      .filter((c) => c.fields.includes(path))
+      .map((c) => c.message || c.rule);
   const visible = (row: FieldRow) => !onlyFlagged || flagged.has(row.path);
 
   const rowProps = (row: FieldRow) => ({
@@ -45,7 +65,10 @@ export function FieldsPanel({ job, editable, onlyFlagged, selected, onSelect, on
           const rows = section.rows.filter(visible);
           if (!rows.length) return null;
           return (
-            <div key={section.rows[0].path} className="divide-y rounded-lg border bg-card">
+            <div
+              key={section.rows[0].path}
+              className="divide-y rounded-lg border bg-card"
+            >
               {rows.map((row) => (
                 <FieldRowView key={row.path} {...rowProps(row)} />
               ))}
@@ -60,7 +83,9 @@ export function FieldsPanel({ job, editable, onlyFlagged, selected, onSelect, on
           <div key={section.key}>
             <h3 className="mb-2 text-sm font-medium">
               {section.label}{" "}
-              <span className="font-normal text-muted-foreground">({section.items.length})</span>
+              <span className="font-normal text-muted-foreground">
+                ({section.items.length})
+              </span>
             </h3>
             {section.items.length === 0 && (
               <p className="rounded-lg border border-dashed p-3 text-sm text-muted-foreground">
@@ -69,7 +94,10 @@ export function FieldsPanel({ job, editable, onlyFlagged, selected, onSelect, on
             )}
             <div className="space-y-2">
               {items.map((item) => (
-                <div key={item.title} className="rounded-lg border bg-card">
+                <div
+                  key={item.rows[0]?.path ?? item.title}
+                  className="rounded-lg border bg-card"
+                >
                   <div className="border-b bg-muted/40 px-3 py-1.5 text-xs font-medium text-muted-foreground">
                     {item.title}
                   </div>
@@ -127,7 +155,9 @@ function FieldRowView({
   }
 
   async function save(raw: string = draft, confirm = false) {
-    const value: Json = confirm ? row.value : parseInput(raw, isNumber ? 0 : "");
+    const value: Json = confirm
+      ? row.value
+      : parseInput(raw, isNumber ? 0 : "");
     if (!confirm && value === row.value) {
       setEditing(false);
       return;
@@ -138,9 +168,14 @@ function FieldRowView({
       onUpdated(updated);
       setEditing(false);
       const ok = updated.validation?.passed;
-      toast.success(`${fieldLabel(row.path)} ${confirm ? "confirmed" : "updated"}`, {
-        description: ok ? "All checks pass." : "Checks re-ran: see the red icons.",
-      });
+      toast.success(
+        `${fieldLabel(row.path)} ${confirm ? "confirmed" : "updated"}`,
+        {
+          description: ok
+            ? "All checks pass."
+            : "Checks re-ran: see the red icons.",
+        },
+      );
     } catch (e) {
       toast.error(e instanceof Error ? e.message : "Could not save");
     } finally {
@@ -201,7 +236,12 @@ function FieldRowView({
               className="h-8"
             />
           )}
-          <Button type="submit" size="icon-sm" aria-label="Save" disabled={saving}>
+          <Button
+            type="submit"
+            size="icon-sm"
+            aria-label="Save"
+            disabled={saving}
+          >
             {saving ? <Loader2 className="animate-spin" /> : <Check />}
           </Button>
           <Button
@@ -224,11 +264,19 @@ function FieldRowView({
           )}
           title={editable ? "Click to edit" : undefined}
         >
-          <span className={cn("break-words", row.value === null && "text-muted-foreground")}>
+          <span
+            className={cn(
+              "break-words",
+              row.value === null && "text-muted-foreground",
+            )}
+          >
             {displayValue(row.value)}
           </span>
           {score?.human_verified ? (
-            <UserCheck className="size-3.5 shrink-0 text-primary" aria-label="Edited by reviewer" />
+            <UserCheck
+              className="size-3.5 shrink-0 text-primary"
+              aria-label="Edited by reviewer"
+            />
           ) : null}
           {editable && (
             <Pencil className="size-3 shrink-0 text-muted-foreground opacity-0 group-hover:opacity-100" />
@@ -255,7 +303,10 @@ function FieldRowView({
         <span />
       )}
       {score ? (
-        <ValidationIcon passes={score.passes_validation >= 1} messages={messages} />
+        <ValidationIcon
+          passes={score.passes_validation >= 1}
+          messages={messages}
+        />
       ) : (
         <span className="size-4" />
       )}

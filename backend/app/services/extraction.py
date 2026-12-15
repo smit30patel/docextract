@@ -25,7 +25,7 @@ from app.services.text_extraction import ExtractedText, extract_text
 from app.services.validation import ValidationReport, validate
 from app.templates import get_template, llm_json_schema
 
-PROMPT_VERSION = "v2"
+PROMPT_VERSION = "v3"  # v3: other_details catch-all
 MAX_ATTEMPTS = 2  # one retry if the reply doesn't fit the template
 
 SYSTEM_PROMPT = """You extract structured data from business documents (invoices, receipts, \
@@ -47,6 +47,10 @@ vendor_address is the vendor's full address on one line, parts separated by ", "
 flag is "low", "normal" or "high" by comparing value to reference_range, even when the document \
 marks abnormal values only with a symbol or not at all.
 - List every line item / item / result row in document order.
+- other_details: every other labeled fact printed on the document that no field above holds \
+(cashier, store number, register, order or account number, customer ID, terms, phone, \
+website...). One entry per fact, label and value copied as printed. Don't repeat values \
+already in other fields, and don't list line items here.
 
 certainty mirrors data exactly (same keys, same list lengths). Each leaf is a number from \
 0 to 1: how sure you are that the value is correct. Use lower numbers where the text is \

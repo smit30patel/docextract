@@ -53,7 +53,7 @@ def test_pipeline_with_perfect_model_flags_nothing():
     truth = truth_of(INVOICE)
     llm = FakeClient(canned={"data": truth, "certainty": {k: 1.0 for k in truth}})
     result = run_pipeline(INVOICE, "invoice", llm=llm)
-    assert result.data == truth
+    assert result.data == {**truth, "other_details": []}
     assert result.validation.failed == []
     assert result.review_fields == []
     assert len(llm.calls) == 1
@@ -118,3 +118,19 @@ def test_clean_pages_never_send_images():
     llm = FakeClient()
     run_pipeline(INVOICE, "invoice", llm=llm, ocr_vision=True)
     assert llm.calls[-1]["images"] == 0
+
+
+def test_other_details_are_kept_and_scored_against_the_page():
+    truth = truth_of(INVOICE)
+    extra = [
+        {"label": "Invoice #", "value": truth["invoice_number"]},  # printed on the page
+        {"label": "Cashier", "value": "Zelda Quixote"},  # not on the page
+        {"label": "Phone", "value": None},
+    ]
+    llm = FakeClient(canned={"data": {**truth, "other_details": extra}, "certainty": {}})
+    result = run_pipeline(INVOICE, "invoice", llm=llm)
+    assert result.data["other_details"] == extra
+    assert result.scores["other_details[0].value"]["found_in_source"] == 1
+    assert result.scores["other_details[1].value"]["found_in_source"] == 0
+    assert "other_details[1].value" in result.review_fields
+    assert result.scores["other_details[1].label"]["found_in_source"] == 1  # labels aren't data

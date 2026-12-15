@@ -11,6 +11,7 @@ found_in_source: 1 if the (normalized) value appears in the extracted text, else
   - currency:  the ISO code or its symbol ($, €, £, ...) appears
   - flag:      a *derived* field (often not printed): uses passes_validation instead
   - null:      0.5 (nothing to look for; absence can't be proven from the text)
+  - other_details labels: 1 (a label like "Phone" may be printed as "Tel"; its value is checked)
 passes_validation: 1 if every validation check covering the field passed.
 llm_certainty: the model's own 0-1 estimate (0.5 if it gave none).
 
@@ -155,7 +156,14 @@ def score_fields(
     out: dict[str, dict[str, float]] = {}
     for path, value in flatten(data).items():
         valid = 1.0 if validation.field_passes(path) else 0.0
-        found = valid if field_name(path) in DERIVED_FIELDS else found_in_source(path, value, src)
+        if field_name(path) in DERIVED_FIELDS:
+            found = valid
+        elif path.startswith("other_details[") and field_name(path) == "label":
+            # A label names the value ("Phone" for a printed "Tel:"), so it isn't data that
+            # must appear verbatim; the value next to it is what gets checked.
+            found = 1.0
+        else:
+            found = found_in_source(path, value, src)
         raw_cert = cert_flat.get(path)
         cert = (
             min(max(float(raw_cert), 0.0), 1.0)
